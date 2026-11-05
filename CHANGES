@@ -1,0 +1,4 @@
+1.0.1
+  - README: new Known issues section (zero or negative raw-intensity samples counted, kept as released); data unchanged
+1.0.0
+  - Initial private deposit.
