@@ -1,0 +1,58 @@
+{
+ "reader": "table",
+ "include_regex": "^sub\\d+_MES_Probe[12]\\.csv$",
+ "table": {
+  "kind": "csv",
+  "sep": ",",
+  "skiprows": 40,
+  "header": true,
+  "time_col": null,
+  "fs": 10,
+  "fs_source": "file header 'Sampling Period[s],0.1' (all 48 files)",
+  "columns": "^CH\\d+\\(\\d+(?:\\.\\d+)?\\)$",
+  "kind_map": {
+   "raw:695": "\\((?:6[5-9]\\d|7[0-4]\\d)(?:\\.\\d+)?\\)",
+   "raw:830": "\\((?:8[0-6]\\d)(?:\\.\\d+)?\\)"
+  },
+  "channel_regex": "^CH(\\d+)\\(",
+  "marker_col": "Mark"
+ },
+ "subject_regex": "^sub(\\d+)_MES_",
+ "acq_regex": "_MES_(Probe[12])\\.csv$",
+ "subjects_expected": 24,
+ "subjects_evidence": "release files sub1..sub24, each with _MES_Probe1.csv and _MES_Probe2.csv (48 files; the two probes of a subject have identical sample counts, i.e. one simultaneous recording); catalogue participant count 24; ratings.csv has rows sub 1..24",
+ "task": "publicspeaking",
+ "wavelengths_evidence": "file header 'Wave[nm],695,830' (Hitachi ETG nominal wavelengths) in every file; per-channel measured wavelengths in the column labels are 700-703 nm and 827-830 nm and are mapped to the nominal 695/830",
+ "table_note": "Hitachi ETG MES csv exports (File Version 2.11, Mode 3x5, two probes per subject, 22 channels each): 40 header lines ending with 'Data', then 'Probe1,CH1(702),CH1(828),...,CH22(...),Mark,Time,BodyMovement,RemovalMark,PreScan' and one row per sample; CH<k>(<wavelength>) are raw light intensities (unit not stated). Each probe file is converted as its own recording with acq-Probe1 / acq-Probe2.",
+ "events_note": "Events come from the Mark column (codes 1-5 in most files; files of sub21-sub24 carry only code 1, five to six times; sub3 lacks code 2, sub12/sub15 repeat codes). The meaning of the codes is not stated in the release; trial_type is the raw code and durations are unknown.",
+ "participants_csv": {
+  "path": "ratings.csv",
+  "id_col": "sub",
+  "id_regex": "^(\\d+)$",
+  "cols": {
+   "PRCS": "PRCS",
+   "Performance": "performance",
+   "Performance_rater1": "performance_rater1",
+   "Performance_rater2": "performance_rater2",
+   "Performance_rater3": "performance_rater3",
+   "Performance_rater4": "performance_rater4"
+  }
+ },
+ "participants_note": [
+  "Columns PRCS, performance and performance_rater1-4 are copied unchanged from the release file ratings.csv (one row per subject, key 'sub' = source subject number). The release does not define the scales; the column names are as given in that file."
+ ],
+ "not_converted_note": "ratings.csv (per-subject scores) is not copied as a file; its values are in participants.tsv. The 48 *_MES_Probe<k>.csv files are the converted recordings.",
+ "known_gaps": [
+  "the two 3x5 probes of each subject are one simultaneous recording but are converted as two recordings (acq-Probe1, acq-Probe2); source/detector pairs of the ETG 3x5 layout are not reconstructed: S<k>_D<k> = channel k of that probe",
+  "Mark codes not described in the release",
+  "intensity unit not stated",
+  "per-channel measured wavelengths (700-703, 827-830 nm) are stored as the nominal 695/830 nm",
+  "BodyMovement, RemovalMark and PreScan columns are not converted",
+  "recording headers state analysis settings (Moving Average 0.5 s) and per-channel 'Exception Ch' flags whose meaning is not stated; channel status is not derived from them",
+  "the recording headers state sex per subject; it is not carried into participants.tsv by the table reader"
+ ],
+ "known_issues": [
+  "Raw light intensity as released contains zero or negative samples in 5 of 48 runs (8 of 2112 channel recordings; 0.071% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
+ ],
+ "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/mendeley_j7cncgsvr5.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 5794 negative and 34 zero samples of 8200104, 8 channel recordings with any non-positive sample, 0 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_j7cncgsvr5",
+ "cid": "mendeley:j7cncgsvr5",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "2.59",
+ "participants": "24",
+ "format": "generic:csv",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.1",
+ "n_files": "49",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/j7cncgsvr5",
+ "title": "Public Speaking Anxiety"
+}

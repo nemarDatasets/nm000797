@@ -1,0 +1,19 @@
+# sourcedata of this private NEMAR copy
+
+## mendeley_j7cncgsvr5/: the original release, exactly as downloaded
+
+- Source: mendeley mendeley:j7cncgsvr5, DOI https://doi.org/10.17632/j7cncgsvr5, URL https://data.mendeley.com/datasets/j7cncgsvr5
+- Title (repository metadata): Public Speaking Anxiety
+- Retrieved: 2026-11-03T22:56:36Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
+- Files: 49 of 49 original files (95,167,772 of 95,167,772 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Checksums: mendeley_j7cncgsvr5/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 49}.
+- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 51 files) are not part of the release and are not included.
+
+## Privacy screen of the original files
+
+Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
+- Left out: 0 files (0 bytes); reasons (files): none. List: mendeley_j7cncgsvr5/EXCLUDED.tsv.
+- Dates and times: 48 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
+- The BIDS validator does not read sourcedata/.
+

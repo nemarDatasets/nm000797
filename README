@@ -1,4 +1,4 @@
-# Public Speaking Anxiety (fNIRS)
+# fNIRS during public speaking anxiety (ECNU 2020)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -64,3 +64,10 @@ Public speaking anxiety VR project raw
 - BodyMovement, RemovalMark and PreScan columns are not converted.
 - recording headers state analysis settings (Moving Average 0.5 s) and per-channel 'Exception Ch' flags whose meaning is not stated; channel status is not derived from them.
 - the recording headers state sex per subject; it is not carried into participants.tsv by the table reader.
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/mendeley_j7cncgsvr5/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK (raw (note): 5% of channels have non-positive samples, 0% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 0 outlier recordings.

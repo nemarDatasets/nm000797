@@ -1,0 +1,2379 @@
+{
+  "id": "mendeley_j7cncgsvr5",
+  "cid": "mendeley:j7cncgsvr5",
+  "format": "table",
+  "formats_seen": {
+    "table": 48,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 48,
+  "recordings": [
+    {
+      "bids": "sub-10/nirs/sub-10_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3826,
+      "n_times_out": 3826,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3826,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 382.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3826,
+      "n_times_out": 3826,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3826,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 382.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3736,
+      "n_times_out": 3736,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3736,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 373.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3736,
+      "n_times_out": 3736,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3736,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 373.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3857,
+      "n_times_out": 3857,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 4,
+      "events_out": 4,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3857,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 4,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 4,
+      "events_tsv": 4,
+      "events_max_onset_s": 320.0,
+      "events_min_onset_s": 17.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 385.7,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3857,
+      "n_times_out": 3857,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 4,
+      "events_out": 4,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3857,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 4,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 4,
+      "events_tsv": 4,
+      "events_max_onset_s": 320.0,
+      "events_min_onset_s": 17.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 385.7,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3888,
+      "n_times_out": 3888,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3888,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 375.0,
+      "events_min_onset_s": 14.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 388.8,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3888,
+      "n_times_out": 3888,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3888,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 375.0,
+      "events_min_onset_s": 14.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 388.8,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3874,
+      "n_times_out": 3874,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3874,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 376.6,
+      "events_min_onset_s": 16.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 387.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3874,
+      "n_times_out": 3874,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3874,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 376.6,
+      "events_min_onset_s": 16.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 387.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4723,
+      "n_times_out": 4723,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4723,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 390.3,
+      "events_min_onset_s": 25.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 472.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4723,
+      "n_times_out": 4723,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000213,
+      "fs_out": 10.000000000000213,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4723,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 390.3,
+      "events_min_onset_s": 25.9,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 472.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3923,
+      "n_times_out": 3923,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3923,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 372.3,
+      "events_min_onset_s": 12.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 392.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3923,
+      "n_times_out": 3923,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3923,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 372.3,
+      "events_min_onset_s": 12.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 392.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3956,
+      "n_times_out": 3956,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3956,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 376.3,
+      "events_min_onset_s": 16.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 395.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3956,
+      "n_times_out": 3956,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3956,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 376.3,
+      "events_min_onset_s": 16.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 395.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3782,
+      "n_times_out": 3782,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3782,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 373.4,
+      "events_min_onset_s": 13.4,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 378.2,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3782,
+      "n_times_out": 3782,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3782,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 373.4,
+      "events_min_onset_s": 13.4,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 378.2,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3768,
+      "n_times_out": 3768,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3768,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 372.7,
+      "events_min_onset_s": 12.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 376.8,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3768,
+      "n_times_out": 3768,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3768,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 372.7,
+      "events_min_onset_s": 12.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 376.8,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-01/nirs/sub-01_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3829,
+      "n_times_out": 3829,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3829,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 377.2,
+      "events_min_onset_s": 17.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 382.9,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-01/nirs/sub-01_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3829,
+      "n_times_out": 3829,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3829,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 377.2,
+      "events_min_onset_s": 17.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 382.9,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3796,
+      "n_times_out": 3796,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3796,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 376.0,
+      "events_min_onset_s": 16.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 379.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3796,
+      "n_times_out": 3796,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3796,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 376.0,
+      "events_min_onset_s": 16.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 379.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3836,
+      "n_times_out": 3836,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3836,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 380.0,
+      "events_min_onset_s": 19.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 383.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3836,
+      "n_times_out": 3836,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3836,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 380.0,
+      "events_min_onset_s": 19.1,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 383.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3891,
+      "n_times_out": 3891,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 6,
+      "events_out": 6,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3891,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 6,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 6,
+      "events_tsv": 6,
+      "events_max_onset_s": 386.1,
+      "events_min_onset_s": 22.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 389.1,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3891,
+      "n_times_out": 3891,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 6,
+      "events_out": 6,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3891,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 6,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 6,
+      "events_tsv": 6,
+      "events_max_onset_s": 386.1,
+      "events_min_onset_s": 22.7,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 389.1,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3795,
+      "n_times_out": 3795,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 6,
+      "events_out": 6,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3795,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 6,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 6,
+      "events_tsv": 6,
+      "events_max_onset_s": 375.3,
+      "events_min_onset_s": 10.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 379.5,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3795,
+      "n_times_out": 3795,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 6,
+      "events_out": 6,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3795,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 6,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 6,
+      "events_tsv": 6,
+      "events_max_onset_s": 375.3,
+      "events_min_onset_s": 10.3,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 379.5,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3889,
+      "n_times_out": 3889,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3889,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 385.5,
+      "events_min_onset_s": 19.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 388.9,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3889,
+      "n_times_out": 3889,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3889,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 385.5,
+      "events_min_onset_s": 19.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 388.9,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3747,
+      "n_times_out": 3747,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3747,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 368.9,
+      "events_min_onset_s": 11.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 374.7,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3747,
+      "n_times_out": 3747,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3747,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 368.9,
+      "events_min_onset_s": 11.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 374.7,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3775,
+      "n_times_out": 3775,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 4,
+      "events_out": 4,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3775,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 4,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 4,
+      "events_tsv": 4,
+      "events_max_onset_s": 374.7,
+      "events_min_onset_s": 14.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 377.5,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3775,
+      "n_times_out": 3775,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 4,
+      "events_out": 4,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3775,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 4,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 4,
+      "events_tsv": 4,
+      "events_max_onset_s": 374.7,
+      "events_min_onset_s": 14.6,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 377.5,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3796,
+      "n_times_out": 3796,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3796,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 372.3,
+      "events_min_onset_s": 12.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 379.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3796,
+      "n_times_out": 3796,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3796,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 372.3,
+      "events_min_onset_s": 12.2,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 379.6,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3834,
+      "n_times_out": 3834,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3834,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 376.0,
+      "events_min_onset_s": 16.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 383.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3834,
+      "n_times_out": 3834,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3834,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 376.0,
+      "events_min_onset_s": 16.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 383.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4322,
+      "n_times_out": 4322,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4322,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 422.8,
+      "events_min_onset_s": 62.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 432.2,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 4322,
+      "n_times_out": 4322,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4322,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 422.8,
+      "events_min_onset_s": 62.8,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 432.2,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3774,
+      "n_times_out": 3774,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3774,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 377.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3774,
+      "n_times_out": 3774,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3774,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 377.4,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3783,
+      "n_times_out": 3783,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3783,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 378.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3783,
+      "n_times_out": 3783,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3783,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 378.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-publicspeaking_acq-Probe1_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3783,
+      "n_times_out": 3783,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3783,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 378.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-publicspeaking_acq-Probe2_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 3783,
+      "n_times_out": 3783,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.000000000000568,
+      "fs_out": 10.000000000000568,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3783,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files))"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 370.0,
+      "events_min_onset_s": 11.0,
+      "events_onset_unparsable": 0,
+      "fs": 10.0,
+      "duration_s": 378.3,
+      "pos_dim": 0,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWAMPLITUDE": 44
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 48
+  },
+  "subjects": 24,
+  "subjects_census": "24",
+  "subjects_expected": 24,
+  "hours": 5.177,
+  "n_ok": 48,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "participants_csv_rows": true,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 16.0
+}

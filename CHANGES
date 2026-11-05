@@ -1,3 +1,10 @@
+1.0.2
+  - sourcedata/ added: the original release files exactly as downloaded (49 files, 95,167,772 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - code/qc/ added: unit check OK (raw (note): 5% of channels have non-positive samples, 0% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 0 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "fNIRS during public speaking anxiety (ECNU 2020)" (was "Public Speaking Anxiety (fNIRS)").
+
 1.0.1
   - README: new Known issues section (zero or negative raw-intensity samples counted, kept as released); data unchanged
 1.0.0
