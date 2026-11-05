@@ -1,44 +1,14 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Public Speaking Anxiety (fNIRS)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants in a virtual-reality public speaking anxiety project, totaling about 5.2 hours across 48 recordings. Data were acquired with a Hitachi ETG system using two 3x5 probes per subject and converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release. Participant-level ratings (PRCS and performance scores) and event markers from the public speaking task are included.",
+  "methods_description": "Continuous-wave fNIRS recorded with a Hitachi ETG (3x5 mode, two probes with 22 channels each, two wavelengths, 10 Hz sampling) during a public speaking task in virtual reality. Marker codes were converted to events. Raw light intensity was stored as CW amplitude channels in SNIRF without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "ECNU, VRLab": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.17632/j7cncgsvr5",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000797",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000797",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Public Speaking Anxiety (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "70.01 MB (49 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants in a virtual-reality public speaking anxiety project, collected by ECNU VRLab. The BIDS-NIRS (SNIRF) conversion contains 48 recordings (two probes per subject, about 5.2 hours in total) from a public speaking task, with event markers and per-subject anxiety and performance ratings in participants.tsv.",
-  "methods_description": "Hitachi ETG recordings with two 3x5 probes per subject (22 channels each, wavelengths near 695/830 nm, 10 Hz sampling), exported as CSV tables of raw light intensity. Each probe was converted to its own SNIRF recording, and event markers from the Mark column became events. No optode positions are available.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -58,10 +28,37 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "BIDS-NIRS"
     }
   ],
-  "source_hash": "9a442c94f5edd4e930120bda6ff49cd07122bcad2ec3885dd5baf79e466b489b"
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/j7cncgsvr5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000797",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000797",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "70.01 MB (49 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "source_hash": "873edf464d3176ad1034dc64ffbdf12875ac05b9e8a8bec2688d4f3f5754ebd4"
 }
