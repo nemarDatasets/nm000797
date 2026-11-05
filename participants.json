@@ -1,0 +1,23 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "PRCS": {
+    "Description": "PRCS as given in the source per-subject table or folder layout"
+  },
+  "performance": {
+    "Description": "performance as given in the source per-subject table or folder layout"
+  },
+  "performance_rater1": {
+    "Description": "performance_rater1 as given in the source per-subject table or folder layout"
+  },
+  "performance_rater2": {
+    "Description": "performance_rater2 as given in the source per-subject table or folder layout"
+  },
+  "performance_rater3": {
+    "Description": "performance_rater3 as given in the source per-subject table or folder layout"
+  },
+  "performance_rater4": {
+    "Description": "performance_rater4 as given in the source per-subject table or folder layout"
+  }
+}
