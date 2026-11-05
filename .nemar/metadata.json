@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Public Speaking Anxiety (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants in a virtual-reality public speaking anxiety project, totaling about 5.2 hours across 48 recordings. Data were acquired with a Hitachi ETG system using two 3x5 probes per subject and converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release. Participant-level ratings (PRCS and performance scores) and event markers from the public speaking task are included.",
-  "methods_description": "Continuous-wave fNIRS recorded with a Hitachi ETG (3x5 mode, two probes with 22 channels each, two wavelengths, 10 Hz sampling) during a public speaking task in virtual reality. Marker codes were converted to events. Raw light intensity was stored as CW amplitude channels in SNIRF without filtering or resampling.",
+  "title": "fNIRS during public speaking anxiety (ECNU 2020)",
+  "description": "A BIDS-NIRS conversion of a public functional near-infrared spectroscopy (fNIRS) dataset collected from 24 participants in a virtual-reality public speaking anxiety project (ECNU VRLab, 2020). It contains 48 continuous-wave recordings (about 5.2 hours) from two simultaneous 3x5 Hitachi ETG probes per subject, with event markers and per-subject ratings (PRCS, performance). The data are converted to SNIRF without filtering or rescaling.",
+  "methods_description": "Recordings were made with a Hitachi ETG system (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling, wavelengths near 702 and 828 nm) during a public speaking task. Raw light-intensity tables were converted to SNIRF CW amplitude channels, and marker codes were converted to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,6 +28,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -53,12 +56,18 @@
     "nirs"
   ],
   "sizes": [
-    "70.01 MB (49 files)"
+    "161 MB (98 files)"
   ],
   "formats": [
+    ".csv",
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "source_hash": "873edf464d3176ad1034dc64ffbdf12875ac05b9e8a8bec2688d4f3f5754ebd4"
+  "source_hash": "8a7221c037a426ddf62c6c49e778b77d6918900068157d7a3e3223b795d6ebc0"
 }
