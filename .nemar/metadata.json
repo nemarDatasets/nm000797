@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during public speaking anxiety (ECNU 2020)",
-  "description": "A BIDS-NIRS conversion of a public functional near-infrared spectroscopy (fNIRS) dataset collected from 24 participants in a virtual-reality public speaking anxiety project (ECNU VRLab, 2020). It contains 48 continuous-wave recordings (about 5.2 hours) from two simultaneous 3x5 Hitachi ETG probes per subject, with event markers and per-subject ratings (PRCS, performance). The data are converted to SNIRF without filtering or rescaling.",
-  "methods_description": "Recordings were made with a Hitachi ETG system (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling, wavelengths near 702 and 828 nm) during a public speaking task. Raw light-intensity tables were converted to SNIRF CW amplitude channels, and marker codes were converted to events.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in a virtual reality setting designed to study public speaking anxiety. The dataset comprises 48 continuous-wave recordings (two probes per subject, about 5.2 hours total) acquired with a Hitachi ETG system, converted to BIDS-NIRS in SNIRF format. Participant-level ratings (PRCS and performance scores) are provided alongside event markers.",
+  "methods_description": "Hitachi ETG fNIRS recordings (3x5 probe layout, two probes per subject, 22 channels each, wavelengths around 702 and 828 nm, 10 Hz sampling) during a VR public speaking task. Raw light-intensity tables were converted to SNIRF as CW amplitude channels without filtering or resampling; event markers were taken from the Mark column.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -56,7 +56,7 @@
     "nirs"
   ],
   "sizes": [
-    "161 MB (98 files)"
+    "165 MB (100 files)"
   ],
   "formats": [
     ".csv",
