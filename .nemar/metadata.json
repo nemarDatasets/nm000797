@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during public speaking anxiety (ECNU 2020)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in a virtual reality setting designed to study public speaking anxiety. The dataset comprises 48 continuous-wave recordings (two probes per subject, about 5.2 hours total) acquired with a Hitachi ETG system, converted to BIDS-NIRS in SNIRF format. Participant-level ratings (PRCS and performance scores) are provided alongside event markers.",
-  "methods_description": "Hitachi ETG fNIRS recordings (3x5 probe layout, two probes per subject, 22 channels each, wavelengths around 702 and 828 nm, 10 Hz sampling) during a VR public speaking task. Raw light-intensity tables were converted to SNIRF as CW amplitude channels without filtering or resampling; event markers were taken from the Mark column.",
+  "title": "Public Speaking Anxiety (fNIRS)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants during a virtual-reality public speaking task designed to study public speaking anxiety. The dataset comprises 48 recordings (two 3x5 probes per subject, 22 channels each, about 5.2 hours in total) converted to BIDS-NIRS (SNIRF), with per-subject anxiety and performance ratings in participants.tsv.",
+  "methods_description": "Hitachi ETG recordings (3x5 probe layout, two probes per subject, 22 channels each, sampling period 0.1 s, wavelengths about 700 and 830 nm) were exported as raw light-intensity tables with event marker codes. They were converted to SNIRF as continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -69,5 +69,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "8a7221c037a426ddf62c6c49e778b77d6918900068157d7a3e3223b795d6ebc0"
+  "source_hash": "76993593ec12c44c9e4a1bc2a681a7855ffcd3658073361e81cb310518061611"
 }
