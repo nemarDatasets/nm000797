@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Public Speaking Anxiety (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants during a virtual-reality public speaking task designed to study public speaking anxiety. The dataset comprises 48 recordings (two 3x5 probes per subject, 22 channels each, about 5.2 hours in total) converted to BIDS-NIRS (SNIRF), with per-subject anxiety and performance ratings in participants.tsv.",
-  "methods_description": "Hitachi ETG recordings (3x5 probe layout, two probes per subject, 22 channels each, sampling period 0.1 s, wavelengths about 700 and 830 nm) were exported as raw light-intensity tables with event marker codes. They were converted to SNIRF as continuous-wave amplitude channels without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants during a virtual-reality public speaking task, collected at East China Normal University to study public speaking anxiety. The BIDS-NIRS conversion (SNIRF) contains 48 recordings, two simultaneous Hitachi ETG 3x5 probes per subject, about 5.2 hours in total, with event markers and per-subject anxiety and performance ratings.",
+  "methods_description": "Hitachi ETG recordings (3x5 mode, two probes with 22 channels each, 10 Hz sampling, wavelengths near 702 and 828 nm) were acquired while participants performed a public speaking task in virtual reality. Marker codes were converted to events. Raw light intensities were converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -48,6 +48,11 @@
       "identifier": "https://nemar.org/dataset/nm000797",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1007/s11682-020-00387-3",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -67,7 +72,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "76993593ec12c44c9e4a1bc2a681a7855ffcd3658073361e81cb310518061611"
+  "source_hash": "d5a79fad38a7a64aa7b8982ad1c2b0020bfb609e7aba0337f5e258b8b5e99c50"
 }
