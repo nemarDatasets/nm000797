@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Public Speaking Anxiety (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants during a virtual-reality public speaking task, collected at East China Normal University to study public speaking anxiety. The BIDS-NIRS conversion (SNIRF) contains 48 recordings, two simultaneous Hitachi ETG 3x5 probes per subject, about 5.2 hours in total, with event markers and per-subject anxiety and performance ratings.",
-  "methods_description": "Hitachi ETG recordings (3x5 mode, two probes with 22 channels each, 10 Hz sampling, wavelengths near 702 and 828 nm) were acquired while participants performed a public speaking task in virtual reality. Marker codes were converted to events. Raw light intensities were converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in a virtual reality paradigm, collected at East China Normal University to study public speaking anxiety. It provides continuous-wave amplitude data from two 3x5 probes per subject, converted to BIDS-NIRS (SNIRF) format, along with per-subject anxiety and performance ratings and event markers.",
+  "methods_description": "Hitachi ETG fNIRS recordings (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling, wavelengths near 695/830 nm) were acquired during a public speaking task. Raw light intensity tables were converted unchanged to SNIRF 1.1 CW amplitude channels, with event codes from the Mark column stored as stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,12 +25,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-infrared spectroscopy"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -75,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d5a79fad38a7a64aa7b8982ad1c2b0020bfb609e7aba0337f5e258b8b5e99c50"
+  "source_hash": "9707e426d27e597111c06edc002364784b1797791a7e020a02e861f0049dad1e"
 }
