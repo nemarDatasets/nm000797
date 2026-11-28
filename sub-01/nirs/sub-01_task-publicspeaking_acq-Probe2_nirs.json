@@ -5,5 +5,6 @@
   "NIRSSourceOptodeCount": 22,
   "NIRSDetectorOptodeCount": 22,
   "RecordingDuration": 382.9,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
