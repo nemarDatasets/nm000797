@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Public Speaking Anxiety (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in a virtual reality paradigm, collected at East China Normal University to study public speaking anxiety. It provides continuous-wave amplitude data from two 3x5 probes per subject, converted to BIDS-NIRS (SNIRF) format, along with per-subject anxiety and performance ratings and event markers.",
-  "methods_description": "Hitachi ETG fNIRS recordings (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling, wavelengths near 695/830 nm) were acquired during a public speaking task. Raw light intensity tables were converted unchanged to SNIRF 1.1 CW amplitude channels, with event codes from the Mark column stored as stimulus events.",
+  "title": "Public Speaking Anxiety",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants during a virtual-reality public speaking anxiety paradigm, collected at East China Normal University. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, comprising 48 recordings (two probes per subject) of continuous-wave amplitude data with event markers. Participant-level anxiety and speech performance ratings are provided in participants.tsv.",
+  "methods_description": "fNIRS was recorded with a Hitachi ETG system (3x5 probe layout, two probes per subject, 22 channels each, two wavelengths, 10 Hz sampling) during a public speaking task. Event markers were taken from the Mark column. Tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "Near-infrared spectroscopy"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -59,7 +59,7 @@
     "nirs"
   ],
   "sizes": [
-    "165 MB (100 files)"
+    "235 MB (148 files)"
   ],
   "formats": [
     ".csv",
@@ -73,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9707e426d27e597111c06edc002364784b1797791a7e020a02e861f0049dad1e"
+  "source_hash": "0bbea098ae8249fd951d8a93efc39dffdac6e6069ae87cecf855662193882532"
 }
