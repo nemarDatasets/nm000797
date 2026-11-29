@@ -1,5 +1,5 @@
 {
-  "Name": "Public Speaking Anxiety (fNIRS)",
+  "Name": "Public Speaking Anxiety",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -16,7 +16,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
     }
   ],
   "SourceDatasets": [
@@ -26,9 +26,9 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.1",
+  "DatasetVersion": "1.0.4",
   "EthicsApprovals": [
     "ethics committee of East China Normal University"
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }
