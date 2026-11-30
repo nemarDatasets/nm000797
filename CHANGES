@@ -1,3 +1,8 @@
+1.0.5 2026-11-29
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name set to "Public Speaking Anxiety", the title of the upstream record 10.17632/j7cncgsvr5 as its registry gives it (was "Public Speaking Anxiety (fNIRS)"); README title set to match.
