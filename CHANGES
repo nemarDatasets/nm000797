@@ -1,3 +1,9 @@
+1.0.8 2026-12-02
+  - Name expanded to "Public Speaking Anxiety: VR fNIRS recordings" (>=25 characters, matching upstream Mendeley Data title and VR fNIRS description); README H1 updated to match.
+  - Aligned DatasetVersion with Version (1.0.8) in dataset_description.json.
+  - Removed stale no-licence boilerplate from README (upstream CC-BY-4.0 licence confirmed) and stale private-copy wording from code/README.
+  - No data file changed.
+
 1.0.7 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
