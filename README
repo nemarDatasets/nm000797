@@ -8,6 +8,11 @@ NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 Public speaking anxiety VR project raw
 
+
+## Citation and contact
+
+ECNU, VRLab. "Public Speaking Anxiety". https://data.mendeley.com/datasets/j7cncgsvr5. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:j7cncgsvr5)
@@ -16,6 +21,17 @@ Public speaking anxiety VR project raw
 - Creators (repository metadata): ECNU, VRLab
 - Publication year: 2020
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: ethics committee of East China Normal University.
+
+
+## At a glance
+
+- 24 participant(s); 48 SNIRF recording(s); task(s): publicspeaking; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
