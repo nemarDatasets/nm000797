@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Public Speaking Anxiety",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in a virtual reality setting, collected to study public speaking anxiety. The data, 48 recordings from two simultaneous 3x5 probes per subject at 10 Hz, are a BIDS-NIRS (SNIRF) conversion of the Mendeley Data release by ECNU VRLab. Participant-level anxiety and speech performance ratings are included in participants.tsv.",
-  "methods_description": "fNIRS was recorded with a Hitachi ETG system using two 3x5 probes (22 channels each, wavelengths near 702 and 828 nm) at 10 Hz during a virtual reality public speaking task. Event markers were recorded in the Mark column. Raw light intensity tables were converted to SNIRF 1.1 as continuous-wave amplitude channels without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in virtual reality, collected to study public speaking anxiety. The dataset contains 48 continuous-wave recordings (two Hitachi ETG 3x5 probes per subject, 10 Hz sampling) with event markers and per-subject anxiety and performance ratings. It is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
+  "methods_description": "fNIRS was recorded with a Hitachi ETG system using two 3x5 probes (22 channels each, two wavelengths) at 10 Hz while participants performed a public speaking task in virtual reality. Raw light intensities were converted to SNIRF continuous-wave amplitude channels without filtering or resampling. Event codes come from the marker column. Participants' anxiety and performance ratings are included in participants.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,9 @@
       "term": "virtual reality"
     },
     {
-      "term": "Anti-Anxiety Agents",
+      "term": "Anxiety",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014151"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -80,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "405caefa176b1d1a193c366ba9d8bda4b0383b69c6489e695b45a99b655a7f19"
+  "source_hash": "6fefda3210977c0f999018849953a3049052cd4dc378d43b92d5047b209be69d"
 }
