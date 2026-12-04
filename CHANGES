@@ -1,3 +1,8 @@
+1.0.10 2026-12-04
+  - aligned dataset Name with source metadata title.
+  - aligned README H1 title with dataset Name.
+  - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
+
 1.0.9 2026-12-04
   - Align dataset Name and README H1 with upstream Mendeley Data v3 title ('Public Speaking Anxiety') and pin version DOI 10.17632/j7cncgsvr5.3.
 
