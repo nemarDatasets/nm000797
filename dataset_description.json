@@ -1,5 +1,5 @@
 {
-  "Name": "Public Speaking Anxiety: VR fNIRS recordings",
+  "Name": "Public Speaking Anxiety",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -7,8 +7,8 @@
     "ECNU, VRLab"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/j7cncgsvr5",
-    "https://data.mendeley.com/datasets/j7cncgsvr5",
+    "https://doi.org/10.17632/j7cncgsvr5.3",
+    "https://data.mendeley.com/datasets/j7cncgsvr5/3",
     "https://doi.org/10.1007/s11682-020-00387-3"
   ],
   "GeneratedBy": [
@@ -21,14 +21,15 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17632/j7cncgsvr5",
-      "URL": "https://data.mendeley.com/datasets/j7cncgsvr5"
+      "DOI": "10.17632/j7cncgsvr5.3",
+      "URL": "https://data.mendeley.com/datasets/j7cncgsvr5/3",
+      "Version": "3"
     }
   ],
-  "HowToAcknowledge": "Please cite ECNU, VRLab. \"Public Speaking Anxiety\". https://data.mendeley.com/datasets/j7cncgsvr5, and this NEMAR deposit.",
-  "DatasetVersion": "1.0.8",
+  "HowToAcknowledge": "Please cite ECNU, VRLab. \"Public Speaking Anxiety\". Mendeley Data, V3, doi:10.17632/j7cncgsvr5.3 (https://data.mendeley.com/datasets/j7cncgsvr5/3), and this NEMAR deposit.",
+  "DatasetVersion": "1.0.9",
   "EthicsApprovals": [
     "ethics committee of East China Normal University"
   ],
-  "Version": "1.0.8"
+  "Version": "1.0.9"
 }

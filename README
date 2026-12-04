@@ -1,4 +1,6 @@
-# Public Speaking Anxiety: VR fNIRS recordings
+# Public Speaking Anxiety
+
+VR fNIRS recordings during public speaking anxiety (ECNU, VRLab).
 
 In short: fNIRS during public speaking anxiety (ECNU 2020).
 
@@ -11,13 +13,13 @@ Public speaking anxiety VR project raw
 
 ## Citation and contact
 
-ECNU, VRLab. "Public Speaking Anxiety". https://data.mendeley.com/datasets/j7cncgsvr5. This deposit is a signal-identical BIDS conversion of that release.
+ECNU, VRLab. "Public Speaking Anxiety". Mendeley Data, V3, doi:10.17632/j7cncgsvr5.3 (https://data.mendeley.com/datasets/j7cncgsvr5/3). This deposit is a signal-identical BIDS conversion of version 3 of that release.
 
 ## Source
 
-- Repository: mendeley (mendeley:j7cncgsvr5)
-- Dataset DOI: https://doi.org/10.17632/j7cncgsvr5
-- URL: https://data.mendeley.com/datasets/j7cncgsvr5
+- Repository: mendeley (mendeley:j7cncgsvr5, version 3, published 2020-09-03)
+- Dataset DOI: https://doi.org/10.17632/j7cncgsvr5.3
+- URL: https://data.mendeley.com/datasets/j7cncgsvr5/3
 - Creators (repository metadata): ECNU, VRLab
 - Publication year: 2020
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
@@ -25,7 +27,7 @@ ECNU, VRLab. "Public Speaking Anxiety". https://data.mendeley.com/datasets/j7cnc
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0 (confirmed by the upstream Mendeley Data record https://doi.org/10.17632/j7cncgsvr5).
+- Licence recorded for this deposit: CC-BY-4.0 (confirmed by the upstream Mendeley Data v3 record https://doi.org/10.17632/j7cncgsvr5.3).
 - Ethics approvals recorded in dataset_description.json: ethics committee of East China Normal University.
 
 
