@@ -1,3 +1,6 @@
+1.0.11 2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+
 1.0.10 2026-12-04
   - aligned dataset Name with source metadata title.
   - aligned README H1 title with dataset Name.
