@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Public Speaking Anxiety",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in virtual reality, collected to study public speaking anxiety. The dataset contains 48 continuous-wave recordings (two Hitachi ETG 3x5 probes per subject, 10 Hz sampling) with event markers and per-subject anxiety and performance ratings. It is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
-  "methods_description": "fNIRS was recorded with a Hitachi ETG system using two 3x5 probes (22 channels each, two wavelengths) at 10 Hz while participants performed a public speaking task in virtual reality. Raw light intensities were converted to SNIRF continuous-wave amplitude channels without filtering or resampling. Event codes come from the marker column. Participants' anxiety and performance ratings are included in participants.tsv.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in a virtual reality environment, collected to study public speaking anxiety. It is a BIDS-NIRS (SNIRF) conversion of the Mendeley Data release, with 48 recordings from two simultaneous 3x5 probes per subject. Participant-level anxiety and speech performance ratings are included.",
+  "methods_description": "fNIRS was recorded with a Hitachi ETG system (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling, wavelengths near 702 and 828 nm) during a VR public speaking task. Raw light intensities were converted unchanged to SNIRF continuous-wave amplitude channels, and event markers were converted to stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6fefda3210977c0f999018849953a3049052cd4dc378d43b92d5047b209be69d"
+  "source_hash": "f27740e4511a9b2dece33a1594dcacc9e38989c68b82fac2e25d5c3096db74e8"
 }
