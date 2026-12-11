@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Public Speaking Anxiety: VR public-speaking fNIRS recordings",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in a virtual reality environment, collected to study public speaking anxiety. It is a BIDS-NIRS (SNIRF) conversion of the Mendeley Data release, with 48 recordings from two simultaneous 3x5 probes per subject. Participant-level anxiety and speech performance ratings are included.",
-  "methods_description": "fNIRS was recorded with a Hitachi ETG system (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling, wavelengths near 702 and 828 nm) during a VR public speaking task. Raw light intensities were converted unchanged to SNIRF continuous-wave amplitude channels, and event markers were converted to stimulus events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a virtual-reality public-speaking task, collected to study public speaking anxiety. It comprises 48 recordings (about 5.2 hours) acquired with a Hitachi ETG system at 10 Hz, converted to BIDS-NIRS (SNIRF) from the Mendeley Data release. Participant-level ratings of anxiety and speech performance are included.",
+  "methods_description": "Recordings were acquired with a Hitachi ETG system (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling) during a VR public-speaking task. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling. Event markers were taken from the Mark column.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,11 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -47,7 +48,7 @@
     {
       "identifier": "10.1007/s11682-020-00387-3",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.17632/j7cncgsvr5.3",
@@ -74,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f27740e4511a9b2dece33a1594dcacc9e38989c68b82fac2e25d5c3096db74e8"
+  "source_hash": "5d4c011139673321cd03d8da6eb39bfd41c99af28e677562a4581fe2d3eb9414"
 }
