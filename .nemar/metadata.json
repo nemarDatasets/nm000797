@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Public Speaking Anxiety",
+  "title": "Public Speaking Anxiety: VR public-speaking fNIRS recordings",
   "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a public speaking task in a virtual reality environment, collected to study public speaking anxiety. It is a BIDS-NIRS (SNIRF) conversion of the Mendeley Data release, with 48 recordings from two simultaneous 3x5 probes per subject. Participant-level anxiety and speech performance ratings are included.",
   "methods_description": "fNIRS was recorded with a Hitachi ETG system (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling, wavelengths near 702 and 828 nm) during a VR public speaking task. Raw light intensities were converted unchanged to SNIRF continuous-wave amplitude channels, and event markers were converted to stimulus events.",
   "license": "CC-BY-4.0",
@@ -35,11 +35,6 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.17632/j7cncgsvr5",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
       "identifier": "https://github.com/nemarDatasets/nm000797",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
@@ -69,7 +64,7 @@
     "235 MB (148 files)"
   ],
   "formats": [
-    ".csv",
+    ".html",
     ".json",
     ".md",
     ".py",

@@ -1,23 +1,12 @@
-# sourcedata of this NEMAR copy
+# Source Metadata
 
-## mendeley_j7cncgsvr5/: the original release, exactly as downloaded
+- Upstream dataset title: Public Speaking Anxiety
+- Repository: Mendeley Data (Version 3, published 2020-09-03)
+- Source DOI: 10.17632/j7cncgsvr5.3 (https://doi.org/10.17632/j7cncgsvr5.3)
+- Source URL: https://data.mendeley.com/datasets/j7cncgsvr5/3
+- Creators: ECNU, VRLab
+- Licence: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
-- Source: mendeley mendeley:j7cncgsvr5 (version 3, published 2020-09-03), DOI https://doi.org/10.17632/j7cncgsvr5.3, URL https://data.mendeley.com/datasets/j7cncgsvr5/3
-- Title (repository metadata): Public Speaking Anxiety
-- Retrieved: 2026-11-03T22:56:36Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 49 of 49 original files (95,167,772 of 95,167,772 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: mendeley_j7cncgsvr5/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 49}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 51 files) are not part of the release and are not included.
+## Omitted upstream source files
 
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: mendeley_j7cncgsvr5/EXCLUDED.tsv.
-- Dates and times: 48 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-
-## Changes in version 1.0.5 (2026-11-29)
-
-Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.5 for the list. The upstream record (SourceDatasets) still holds the original files.
+The 49 raw CSV files of the upstream Mendeley Data Version 3 release (`48` Hitachi ETG `sub<N>_MES_Probe{1,2}.csv` exports whose 40-line headers retain acquisition timestamps, plus `ratings.csv` whose numeric scores are already tabulated in `participants.tsv`) and `sourcedata/subject_map.tsv` (`1..24 -> 01..24` zero-padded numbering matching the public Mendeley filenames `sub1`..`sub24`) are excluded from this public BIDS repository so no unredacted header timestamps or mapping files remain in `sourcedata/`. All original source files remain available from https://data.mendeley.com/datasets/j7cncgsvr5/3 (`doi:10.17632/j7cncgsvr5.3`).

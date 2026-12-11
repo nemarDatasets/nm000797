@@ -1,5 +1,5 @@
 {
-  "Name": "Public Speaking Anxiety",
+  "Name": "Public Speaking Anxiety: VR public-speaking fNIRS recordings",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -26,10 +26,10 @@
       "Version": "3"
     }
   ],
-  "HowToAcknowledge": "Please cite ECNU, VRLab. \"Public Speaking Anxiety\". Mendeley Data, V3, doi:10.17632/j7cncgsvr5.3 (https://data.mendeley.com/datasets/j7cncgsvr5/3), and this NEMAR deposit.",
-  "DatasetVersion": "1.0.10",
+  "HowToAcknowledge": "Please cite ECNU, VRLab (2020). \"Public Speaking Anxiety\" (Version 3). Mendeley Data, https://doi.org/10.17632/j7cncgsvr5.3 (https://data.mendeley.com/datasets/j7cncgsvr5/3, CC-BY-4.0).",
+  "DatasetVersion": "1.0.12",
   "EthicsApprovals": [
     "ethics committee of East China Normal University"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }

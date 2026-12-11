@@ -1,4 +1,4 @@
-# Public Speaking Anxiety
+# Public Speaking Anxiety: VR public-speaking fNIRS recordings
 
 VR fNIRS recordings during public speaking anxiety (ECNU, VRLab).
 
@@ -13,7 +13,7 @@ Public speaking anxiety VR project raw
 
 ## Citation and contact
 
-ECNU, VRLab. "Public Speaking Anxiety". Mendeley Data, V3, doi:10.17632/j7cncgsvr5.3 (https://data.mendeley.com/datasets/j7cncgsvr5/3). This deposit is a signal-identical BIDS conversion of version 3 of that release.
+ECNU, VRLab (2020). "Public Speaking Anxiety" (Version 3). Mendeley Data, `doi:10.17632/j7cncgsvr5.3` (https://data.mendeley.com/datasets/j7cncgsvr5/3, CC-BY-4.0). Because the upstream title (`"Public Speaking Anxiety"`, 23 characters) is below NEMAR's 25-character minimum `Name` length, `Name` uses `"Public Speaking Anxiety: VR public-speaking fNIRS recordings"` while citing the exact upstream title `"Public Speaking Anxiety"` here.
 
 ## Source
 
@@ -25,7 +25,7 @@ ECNU, VRLab. "Public Speaking Anxiety". Mendeley Data, V3, doi:10.17632/j7cncgsv
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status (2026-12-11)
 
 - Licence recorded for this deposit: CC-BY-4.0 (confirmed by the upstream Mendeley Data v3 record https://doi.org/10.17632/j7cncgsvr5.3).
 - Ethics approvals recorded in dataset_description.json: ethics committee of East China Normal University.
@@ -33,7 +33,7 @@ ECNU, VRLab. "Public Speaking Anxiety". Mendeley Data, V3, doi:10.17632/j7cncgsv
 
 ## At a glance
 
-- 24 participant(s); 48 SNIRF recording(s); task(s): publicspeaking; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 24 participants; 48 SNIRF recordings (5.18 hours); task: `publicspeaking`; sampling 10.0 Hz (converted from Mendeley Data `10.17632/j7cncgsvr5.3` Version 3; details in Conversion below).
 
 ## Contents of this copy
 
@@ -54,7 +54,7 @@ ECNU, VRLab. "Public Speaking Anxiety". Mendeley Data, V3, doi:10.17632/j7cncgsv
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Hitachi ETG MES csv exports (File Version 2.11, Mode 3x5, two probes per subject, 22 channels each): 40 header lines ending with 'Data', then 'Probe1,CH1(702),CH1(828),...,CH22(...),Mark,Time,BodyMovement,RemovalMark,PreScan' and one row per sample; CH<k>(<wavelength>) are raw light intensities (unit not stated). Each probe file is converted as its own recording with acq-Probe1 / acq-Probe2.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: BIDS participants `sub-01` through `sub-24` correspond one-to-one by zero-padded index to the numbered public Mendeley v3 filenames `sub1_MES_Probe{1,2}.csv` through `sub24_MES_Probe{1,2}.csv` (`1..24 -> 01..24`); `sourcedata/subject_map.tsv` is omitted from this public revision.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 48 files)).
@@ -84,10 +84,11 @@ ECNU, VRLab. "Public Speaking Anxiety". Mendeley Data, V3, doi:10.17632/j7cncgsv
 - recording headers state analysis settings (Moving Average 0.5 s) and per-channel 'Exception Ch' flags whose meaning is not stated; channel status is not derived from them.
 - the recording headers state sex per subject; it is not carried into participants.tsv by the table reader.
 
-## Source data, code and quality checks (version 1.0.2)
+## Source provenance, code and quality checks
 
-- sourcedata/mendeley_j7cncgsvr5/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- `sourcedata/README`: provenance note pointing to the upstream Mendeley Data v3 release (`doi:10.17632/j7cncgsvr5.3`, https://data.mendeley.com/datasets/j7cncgsvr5/3); the 49 raw CSV files (whose Hitachi ETG headers carry acquisition timestamps) and `sourcedata/subject_map.tsv` are excluded from this public BIDS repository.
+- `derivatives/neuralreport/`: 4-file automated signal quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`) generated with `NeuralReport`.
+- `code/`: the conversion scripts, inputs, and QC summaries (`code/qc/`) used for this BIDS conversion.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 5% of channels have non-positive samples, 0% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 0 outlier recordings.
 ## SNIRF container notes
