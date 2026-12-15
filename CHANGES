@@ -1,3 +1,6 @@
+1.0.13 2026-12-15
+  - Update metadata date.
+
 1.0.12 2026-12-11
   - Revision answering NEMAR reviews UID 223557, UID 223236 and UID 220785: removed the 49 raw Mendeley CSV files under sourcedata/mendeley_j7cncgsvr5/ (whose Hitachi ETG headers retained acquisition timestamps) and sourcedata/subject_map.tsv from the public revision, and reconciled README, sourcedata/README and code/README to match the public tree.
   - Name set to "Public Speaking Anxiety: VR public-speaking fNIRS recordings" (>=25 chars, synced across README heading, .nemar/metadata.json and NeuralReport) while preserving the upstream Mendeley Data Version 3 citation (DOI 10.17632/j7cncgsvr5.3, Version '3', CC-BY-4.0) separately, synced DatasetVersion and Version to 1.0.12, and added the 4-file regular-Git derivatives/neuralreport/ summary and .gitattributes. No SNIRF recordings changed.
