@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Public Speaking Anxiety: VR public-speaking fNIRS recordings",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a virtual-reality public-speaking task designed to elicit public speaking anxiety. The dataset comprises 48 continuous-wave SNIRF recordings (about 5.2 hours, 10 Hz) acquired with a Hitachi ETG system using two 3x5 probes per participant, with event markers and per-subject ratings (PRCS, performance, and four rater performance scores) stored in participants.tsv. It is a BIDS-NIRS conversion of the Mendeley Data release by ECNU VRLab. The associated article is Kuai et al. (2020), Brain Imaging and Behavior, 'Higher anxiety rating does not mean poor speech performance: dissociation of the neural mechanisms of anticipation and delivery of public speaking' (doi:10.1007/s11682-020-00387-3).",
-  "methods_description": "Hitachi ETG 3x5 probe fNIRS recordings (two probes per subject, 22 channels each, wavelengths near 700 and 830 nm) sampled at 10 Hz during a VR public-speaking task. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling; event codes from the Mark column became stimulus events.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a virtual-reality public-speaking task designed to probe public speaking anxiety. The dataset comprises 48 recordings (about 5.2 hours) acquired at 10 Hz with a Hitachi ETG system using two 3x5 probes per participant. It is a BIDS-NIRS (SNIRF) conversion of the Mendeley Data release and includes per-subject ratings (PRCS and performance scores); the release does not define these scales.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG system (two 3x5 probes, 22 channels each, 10 Hz sampling, wavelengths near 700 and 830 nm) while participants performed a VR public-speaking task. Raw light-intensity tables were converted to SNIRF as CW amplitude data without filtering or resampling. Event markers were taken from the Mark column. Ethics approval was granted by the ethics committee of East China Normal University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,9 +17,6 @@
       "term": "public speaking anxiety"
     },
     {
-      "term": "public speaking"
-    },
-    {
       "term": "virtual reality"
     },
     {
@@ -30,11 +27,10 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -51,7 +47,7 @@
     {
       "identifier": "10.1007/s11682-020-00387-3",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.17632/j7cncgsvr5.3",
@@ -78,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "028f24d3aa5d3a55fb010a1e13e6d221ff52b3447fc9836f768e09e699a593c4"
+  "source_hash": "da2e7e3b1ce5cdc8aca4390b3fe5fa195b16642d838410d67db03b4880a2b3d9"
 }
