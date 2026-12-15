@@ -27,9 +27,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite ECNU, VRLab (2020). \"Public Speaking Anxiety\" (Version 3). Mendeley Data, https://doi.org/10.17632/j7cncgsvr5.3 (https://data.mendeley.com/datasets/j7cncgsvr5/3, CC-BY-4.0).",
-  "DatasetVersion": "1.0.13",
   "EthicsApprovals": [
     "ethics committee of East China Normal University"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
