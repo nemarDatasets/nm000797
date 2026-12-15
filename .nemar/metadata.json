@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Public Speaking Anxiety: VR public-speaking fNIRS recordings",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a virtual-reality public-speaking task, collected to study public speaking anxiety. It comprises 48 recordings (about 5.2 hours) acquired with a Hitachi ETG system at 10 Hz, converted to BIDS-NIRS (SNIRF) from the Mendeley Data release. Participant-level ratings of anxiety and speech performance are included.",
-  "methods_description": "Recordings were acquired with a Hitachi ETG system (3x5 mode, two probes per subject, 22 channels each, 10 Hz sampling) during a VR public-speaking task. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling. Event markers were taken from the Mark column.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a virtual-reality public-speaking task designed to elicit public speaking anxiety. The dataset comprises 48 continuous-wave SNIRF recordings (about 5.2 hours, 10 Hz) acquired with a Hitachi ETG system using two 3x5 probes per participant, with event markers and per-subject ratings (PRCS, performance, and four rater performance scores) stored in participants.tsv. It is a BIDS-NIRS conversion of the Mendeley Data release by ECNU VRLab. The associated article is Kuai et al. (2020), Brain Imaging and Behavior, 'Higher anxiety rating does not mean poor speech performance: dissociation of the neural mechanisms of anticipation and delivery of public speaking' (doi:10.1007/s11682-020-00387-3).",
+  "methods_description": "Hitachi ETG 3x5 probe fNIRS recordings (two probes per subject, 22 channels each, wavelengths near 700 and 830 nm) sampled at 10 Hz during a VR public-speaking task. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling; event codes from the Mark column became stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,6 +15,9 @@
     },
     {
       "term": "public speaking anxiety"
+    },
+    {
+      "term": "public speaking"
     },
     {
       "term": "virtual reality"
@@ -75,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5d4c011139673321cd03d8da6eb39bfd41c99af28e677562a4581fe2d3eb9414"
+  "source_hash": "028f24d3aa5d3a55fb010a1e13e6d221ff52b3447fc9836f768e09e699a593c4"
 }
