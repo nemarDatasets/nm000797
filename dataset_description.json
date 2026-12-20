@@ -1,5 +1,5 @@
 {
-  "Name": "Public Speaking Anxiety: VR public-speaking fNIRS recordings",
+  "Name": "Public Speaking Anxiety (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
