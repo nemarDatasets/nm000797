@@ -11,7 +11,7 @@ import re
 import unicodedata
 from difflib import SequenceMatcher
 
-R5 = os.environ.get('R5', '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103')
+R5 = os.environ.get('R5', './data')
 P = os.environ.get('PAPERS_OUT', os.path.join(R5, 'papers'))
 CENSUS = os.path.join(R5, 'census')
 

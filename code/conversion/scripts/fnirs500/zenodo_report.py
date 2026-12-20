@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import read_jsonl  # noqa: E402
 
 R5 = sys.argv[1]
-R = '/voyager/ceph/groups/sdp190/bpinto/fnirs-discovery-20261103'
+R = './data'
 recs = {}
 for fn in ('records.jsonl', 'records2.jsonl'):
     for r in read_jsonl(f'{R5}/zenodo/harvest/{fn}'):

@@ -13,7 +13,7 @@ import sys
 import tarfile
 import zipfile
 
-PYLIB = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/containers/pylib'
+PYLIB = './data'
 ARCH_RX = re.compile(r'(?i)\.(zip|7z|rar|tar|tgz|tar\.gz|tar\.bz2|tbz2|tar\.xz|txz)$')
 
 

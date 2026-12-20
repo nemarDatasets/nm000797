@@ -13,6 +13,6 @@
  "size_gb": "0.1",
  "n_files": "49",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/j7cncgsvr5",
+ "local_path": "./data",
  "title": "Public Speaking Anxiety"
 }

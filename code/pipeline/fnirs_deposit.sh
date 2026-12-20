@@ -9,8 +9,8 @@
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
 # Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6/work/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
-ROOT=/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005; cd $ROOT
-R6=/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104
+ROOT=./cd $ROOT
+R6=./data
 ID=$1; SNAP=$2; WID=../../fnirs-bids-20261104/work/$ID; W=$R6/work/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
 # fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches /work/mk_vb_<n> collided -> readfail)
 export MK_WORK=/work/mkw_$ID; mkdir -p $MK_WORK
@@ -21,14 +21,14 @@ mapfile -t PL < <($PY - "$R6/plan/plan.tsv" "$ID" <<'PYP'
 import csv,sys,re
 for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
     if r['id']==sys.argv[2]:
-        c=list(csv.DictReader(open('/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/census/fnirs_datasets_papers.csv')))
+        c=list(csv.DictReader(open('./data')))
         row=[x for x in c if x['cid']==r['cid']][0]
         doi=row['doi'] if row['doi']!='unknown' else ''
         idp=r['cid'].split(':',1)[-1]
         t=re.sub(r'\s+',' ',row['dataset_title']).strip()
         try:
             import json as _j
-            t=_j.load(open(f"/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/{sys.argv[2]}/bids/dataset_description.json"))['Name'].replace(' (fNIRS)','')
+            t=_j.load(open(f"./data"))['Name'].replace(' (fNIRS)','')
         except Exception: pass
         print((f"https://doi.org/{doi} " if doi else (row['url']+' '))+f"({row['repository']} {idp}, {t[:120]}; licence {row['licence']}: private copy, not for redistribution)")
         print(idp); print(doi or idp); print(t[:60])
@@ -69,10 +69,10 @@ if [ -e $W/NEMAR_ID ] || [ -e $T/.nemar ]; then
 fi
 source $H/laneM_env.sh >/dev/null 2>&1
 laneM_setup_home
-export PATH="/home/bpinto/bin:/home/bpinto/bin/bun/bin:$PATH"
+export PATH="./data"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
 # the pod mounts only .../sdp190/bpinto: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); bpinto rbytes = group rbytes
-quota_free(){ $PY -c "import os;g='/voyager/ceph/groups/sdp190';b=g+'/bpinto'
+quota_free(){ $PY -c "import os;g='./data';b=g+'/bpinto'
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
 print(q-u)"; }

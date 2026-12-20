@@ -94,7 +94,7 @@
  "size_gb": "0.1",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 49 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/j7cncgsvr5",
+ "local_path": "./data",
  "mirrors": "10.17632/j7cncgsvr5.3 (DataCite related); 10.17632/j7cncgsvr5.2 (DataCite related); 10.17632/j7cncgsvr5.1 (DataCite related)",
  "flags": "none",
  "notes": "none",

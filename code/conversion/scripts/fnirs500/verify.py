@@ -22,7 +22,7 @@ import zlib
 sys.path.insert(0, os.path.dirname(__file__))
 from common import http, jget, log, Publisher, fnirs_match, ext_of, strip_html, read_jsonl, STATS, WORK, R5  # noqa: E402
 
-R = '/voyager/ceph/groups/sdp190/bpinto/fnirs-discovery-20261103'
+R = './data'
 GROUPS = ['zenodo', 'figshare', 'osf', 'dryad', 'dataverse', 'mendeley', 'openneuro', 'dandi', 'hf', 'physionet',
           'sciencedb', 'github', 'doi', 'other']
 

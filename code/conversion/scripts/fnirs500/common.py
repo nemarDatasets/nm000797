@@ -23,7 +23,7 @@ import urllib.request
 UA = 'eegdash-fnirs500/0.1 (mailto:b.aristimunha@gmail.com)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103')
+R5 = os.environ.get('R5', './data')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 

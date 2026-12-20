@@ -1,7 +1,7 @@
 {
  "id": "mendeley_j7cncgsvr5",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/l9/corr/mendeley_j7cncgsvr5/bids",
+ "tree": "./data",
  "n_recordings": 48,
  "n_read": 48,
  "read_errors": [],

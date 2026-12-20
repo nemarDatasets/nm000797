@@ -38,8 +38,8 @@ from .snirf_io import (apply_type_override, read_snirf, read_snirf_all_blocks, s
                        write_snirf)
 from .stage import Stager
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = './data'
+R6 = './data'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
