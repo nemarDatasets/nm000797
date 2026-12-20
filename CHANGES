@@ -1,31 +1,43 @@
-1.0.14 2026-12-15
+1.0.15	2026-12-20
+  - README: heading and dataset_description.json Name now both "Public Speaking Anxiety (fNIRS)"; the earlier README sentence naming a different Name is corrected.
+  - README: per-recording channel count stated (44 channels per SNIRF recording: 22 source-detector pairs x 2 wavelengths; 2112 channels across 48 recordings); 24 participants, 48 recordings and 10.0 Hz sampling stated.
+  - README: the phantom path to the source-to-BIDS subject mapping file is removed (the file is not in this copy); the exclusion of the 49 original CSV files and the mapping file is described in the Conversion section and in sourcedata/README.
+  - README: "no associated paper identified" replaced by the related reference doi:10.1007/s11682-020-00387-3 (Kuai et al., 2021), stated as not verified to be the source paper.
+  - README: added a Directory layout section listing the real top-level files and folders; fixed a missing blank line before the SNIRF container notes heading.
+  - sourcedata/README: lists the two files on disk and the excluded source files; the subject-mapping file path removed.
+  - sourcedata/LICENCE-source.txt: internal approval wording removed; points to the source repository for the data.
+  - code/: converter and pipeline scripts, review notes and config no longer contain workstation or cluster paths, workspace names, worker or job tags, or contact details; relative placeholders (<ROOT>, <WORK_DIR>, <CONTACT_EMAIL>, <DEPOSITOR>) replace them. Code behaviour is unchanged apart from these placeholders. code/README points to the source repository, not to a sourcedata folder.
+  - derivatives/neuralreport/ title aligned with Name.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
+1.0.14	2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
 
-1.0.13 2026-12-15
+1.0.13	2026-12-15
   - Update metadata date.
 
-1.0.12 2026-12-11
+1.0.12	2026-12-11
   - Revision answering NEMAR reviews UID 223557, UID 223236 and UID 220785: removed the 49 raw Mendeley CSV files under sourcedata/mendeley_j7cncgsvr5/ (whose Hitachi ETG headers retained acquisition timestamps) and sourcedata/subject_map.tsv from the public revision, and reconciled README, sourcedata/README and code/README to match the public tree.
   - Name set to "Public Speaking Anxiety: VR public-speaking fNIRS recordings" (>=25 chars, synced across README heading, .nemar/metadata.json and NeuralReport) while preserving the upstream Mendeley Data Version 3 citation (DOI 10.17632/j7cncgsvr5.3, Version '3', CC-BY-4.0) separately, synced DatasetVersion and Version to 1.0.12, and added the 4-file regular-Git derivatives/neuralreport/ summary and .gitattributes. No SNIRF recordings changed.
 
-1.0.11 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+1.0.11	2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper (enrich_events; the lookup table it used is not part of this copy).
 
-1.0.10 2026-12-04
+1.0.10	2026-12-04
   - aligned dataset Name with source metadata title.
   - aligned README H1 title with dataset Name.
   - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
 
-1.0.9 2026-12-04
+1.0.9	2026-12-04
   - Align dataset Name and README H1 with upstream Mendeley Data v3 title ('Public Speaking Anxiety') and pin version DOI 10.17632/j7cncgsvr5.3.
 
-1.0.8 2026-12-02
+1.0.8	2026-12-02
   - Name expanded to "Public Speaking Anxiety: VR fNIRS recordings" (>=25 characters, matching upstream Mendeley Data title and VR fNIRS description); README H1 updated to match.
   - Aligned DatasetVersion with Version (1.0.8) in dataset_description.json.
   - Removed stale no-licence boilerplate from README (upstream CC-BY-4.0 licence confirmed) and stale private-copy wording from code/README.
   - No data file changed.
 
-1.0.7 2026-12-02
+1.0.7	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
   - Enrichment: README citation section.
@@ -33,39 +45,39 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.7 (was 1.0.6).
 
-1.0.6 2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+1.0.6	2026-11-30
+  - README: the mapping from source codes to BIDS labels is described (no mapping file is included in the public revision).
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
 
-1.0.5 2026-11-29
+1.0.5	2026-11-29
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
   - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
   - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
 
-1.0.4 2026-11-29
+1.0.4	2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name set to "Public Speaking Anxiety", the title of the upstream record 10.17632/j7cncgsvr5 as its registry gives it (was "Public Speaking Anxiety (fNIRS)"); README title set to match.
   - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES, dataset_description.json GeneratedBy).
   - Version and DatasetVersion in dataset_description.json set to 1.0.4.
   - No data file changed.
 
-1.0.3 2026-11-28
+1.0.3	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 
-1.0.2 2026-11-05
+1.0.2	2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (49 files, 95,167,772 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK (raw (note): 5% of channels have non-positive samples, 0% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 0 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to "fNIRS during public speaking anxiety (ECNU 2020)" (was "Public Speaking Anxiety (fNIRS)").
 
-1.0.1 2026-11-05
+1.0.1	2026-11-05
   - README: new Known issues section (zero or negative raw-intensity samples counted, kept as released); data unchanged
 
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial NEMAR deposit: BIDS-NIRS conversion of the public source release.
   - Privacy correction: identifying values masked in 2 file(s).

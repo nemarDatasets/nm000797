@@ -36,7 +36,7 @@ P3-3 privacy gate had no tokens for this dataset
 - dataset_description: CC-BY-4.0 (source), Authors as repository creators, links, GeneratedBy, SourceDatasets present. No paper is stated (README Known gaps says so).
 
 ## Not covered
-- MNE/mne_bids load check (coordinator).
+- MNE/mne_bids load check (maintainer).
 - The other 44 files were not re-read sample by sample (the gate round trip covers them).
 - I did not check whether the 0.5 s moving-average setting was applied to the exported samples.
 

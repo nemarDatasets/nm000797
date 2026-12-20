@@ -7,6 +7,13 @@
 - Creators: ECNU, VRLab
 - Licence: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
-## Omitted upstream source files
+## Contents of this folder
 
-The 49 raw CSV files of the upstream Mendeley Data Version 3 release (`48` Hitachi ETG `sub<N>_MES_Probe{1,2}.csv` exports whose 40-line headers retain acquisition timestamps, plus `ratings.csv` whose numeric scores are already tabulated in `participants.tsv`) and `sourcedata/subject_map.tsv` (`1..24 -> 01..24` zero-padded numbering matching the public Mendeley filenames `sub1`..`sub24`) are excluded from this public BIDS repository so no unredacted header timestamps or mapping files remain in `sourcedata/`. All original source files remain available from https://data.mendeley.com/datasets/j7cncgsvr5/3 (`doi:10.17632/j7cncgsvr5.3`).
+- `LICENCE-source.txt`: licence of the original release.
+- `README`: this file.
+
+No original data files are in this folder.
+
+## Excluded upstream source files
+
+The 49 original CSV files of the upstream Mendeley Data Version 3 release are not included in this public repository: 48 Hitachi ETG recording exports (`sub<N>_MES_Probe{1,2}.csv`, whose 40-line headers carry acquisition timestamps) and `ratings.csv` (per-subject scores, whose values are tabulated in `participants.tsv`). The source-to-BIDS subject mapping file (zero-padded numbering `1..24 -> 01..24` matching the public filenames `sub1`..`sub24`) is also excluded. All original source files remain available from https://data.mendeley.com/datasets/j7cncgsvr5/3 (`doi:10.17632/j7cncgsvr5.3`).

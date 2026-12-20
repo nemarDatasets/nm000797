@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Public Speaking Anxiety: VR public-speaking fNIRS recordings`.
+Automated signal quality and feasibility summary for `Public Speaking Anxiety (fNIRS)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

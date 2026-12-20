@@ -54,5 +54,5 @@
  "known_issues": [
   "Raw light intensity as released contains zero or negative samples in 5 of 48 runs (8 of 2112 channel recordings; 0.071% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
  ],
- "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/mendeley_j7cncgsvr5.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 5794 negative and 34 zero samples of 8200104, 8 channel recordings with any non-positive sample, 0 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
+ "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (<ROOT>/qc/units/mendeley_j7cncgsvr5.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 5794 negative and 34 zero samples of 8200104, 8 channel recordings with any non-positive sample, 0 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
 }

@@ -1,4 +1,4 @@
-"""Enrich a BIDS-NIRS NEMAR deposit with sourcedata/, code/, the OA paper and QC (Bruno 5 Nov 2026 10:52 UTC).
+"""Enrich a BIDS-NIRS NEMAR deposit with sourcedata/, code/, the OA paper and QC (5 Nov 2026 10:52 UTC).
 
 prepare  builds a stage directory for one dataset, read-only on the originals and on the deposited tree:
          - sourcedata/<repository>_<id>/<relpath>: every original file of the release, exactly as downloaded (same relative
@@ -512,7 +512,7 @@ def screen_code(text, tokens):
 # ---------------------------------------------------------------- prepare
 def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, review_dir=None, files_tree=None, conv_dir=None):
     t0 = time.time()
-    W = f'{R6}/work/{pid}'
+    W = f'{R6}/<PATH_TO_DATA>/{pid}'
     tree = tree or f'{W}/bids'
     plan = load_plan(pid)
     row = load_row(plan['cid'])
@@ -529,7 +529,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     cd = conv_dir or f'{W}/conv'
     ctokens = set(tokens) | (set(read_tokens(os.path.dirname(cd))) if conv_dir else set())   # our own texts
     # source participant codes that the conversion replaced by another label (subject_map.tsv) never appear outside
-    # sourcedata/ (Bruno rule 4, 5 Nov: the mapping only in sourcedata context)
+    # sourcedata/ (rule 4, 5 Nov: the mapping only in sourcedata context)
     for smp in {f'{cd}/subject_map.tsv', f'{W}/conv/subject_map.tsv'}:
         try:
             for r in csv.DictReader(open(smp, encoding='utf-8'), delimiter='\t'):
@@ -633,7 +633,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     lic = [f'Licence of the original release ({plan["cid"]}) as stated by the source: {lic_name}',
            f'Licence URL: {lic_url or "not stated"}', f'Licence statement source: {row.get("licence_src") or "census"}',
            f'Redistribution (census reading of the licence): {row.get("redistribution") or "unknown"}',
-           'This private NEMAR copy of the original files was approved by Bruno Aristimunha (24 Oct 2026, private copy allowed). '
+           'This private NEMAR copy of the original files was approved by <DEPOSITOR> (24 Oct 2026, private copy allowed). '
            'It is not a publication or redistribution of the release; obtain the data from the original repository.']
     wfile(files_dir, 'sourcedata/LICENCE-source.txt', '\n'.join(lic) + '\n')
     # ---- paper
@@ -1086,9 +1086,9 @@ def commit(pid, stage, tree, base, message):
         if (a.st_dev, a.st_ino, a.st_size) != (b.st_dev, b.st_ino, b.st_size) or b.st_size != size:
             raise SystemExit(f'hardlink check failed: {key}')
         linked += 1
-    env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': 'Bruno Aristimunha',
-           'GIT_AUTHOR_EMAIL': 'b.aristimunha@gmail.com', 'GIT_COMMITTER_NAME': 'Bruno Aristimunha',
-           'GIT_COMMITTER_EMAIL': 'b.aristimunha@gmail.com'}
+    env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': '<DEPOSITOR>',
+           'GIT_AUTHOR_EMAIL': '<CONTACT_EMAIL>', 'GIT_COMMITTER_NAME': '<DEPOSITOR>',
+           'GIT_COMMITTER_EMAIL': '<CONTACT_EMAIL>'}
     if os.path.exists(env['GIT_INDEX_FILE']):
         os.remove(env['GIT_INDEX_FILE'])
     git(tree, 'read-tree', base, env=env)

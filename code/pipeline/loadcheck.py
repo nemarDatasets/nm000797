@@ -1,8 +1,8 @@
-"""Ready-to-process load check (Bruno 4 Nov 21:37): every recording of a BIDS-NIRS tree must load with
+"""Ready-to-process load check (4 Nov 21:37): every recording of a BIDS-NIRS tree must load with
 mne_bids.read_raw_bids with fNIRS channel types, a sampling frequency equal to the sidecar, events = annotations,
 and plausible units. Read-only on the tree. Writes <out>/<id>.json and appends one line per dataset to <out>/summary.tsv.
 
-usage: loadcheck.py --out DIR [--root R6/work] [--jobs N] [--max-files N] id [id ...]
+usage: loadcheck.py --out DIR [--root <ROOT>/work] [--jobs N] [--max-files N] id [id ...]
 """
 import argparse
 import csv
@@ -181,7 +181,7 @@ def main():
     ap.add_argument('--root', default='./data')
     ap.add_argument('--jobs', type=int, default=8)
     ap.add_argument('--max-files', type=int, default=0)
-    ap.add_argument('--roots', help='TSV id<TAB>bids path: check these trees (read-only) instead of R6/work/<id>/bids')
+    ap.add_argument('--roots', help='TSV id<TAB>bids path: check these trees (read-only) instead of <ROOT>/<PATH_TO_DATA>/<id>/bids')
     ap.add_argument('ids', nargs='*')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)

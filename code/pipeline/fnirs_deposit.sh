@@ -1,23 +1,23 @@
 #!/usr/bin/env bash
-# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (Bruno 4 Nov 21:33 UTC:
-# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6/work/<ID>
-# (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104/work/<ID>), no conversion step (the tree was converted,
-# gated and reviewed before; requires R6/work/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
+# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (4 Nov 21:33 UTC:
+# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir <ROOT>/<PATH_TO_DATA>/<ID>
+# (WID passed to the shared upload wrapper as ../../fnirs-bids/<PATH_TO_DATA>/<ID>), no conversion step (the tree was converted,
+# gated and reviewed before; requires <ROOT>/<PATH_TO_DATA>/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
 # SNIRF/HDF5 privacy screen (fnirs_bids.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
-# R6/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> mku1024 S3 upload with sha256
+# <ROOT>/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> mku1024 S3 upload with sha256
 # read-back -> nemar-cli finish -> live gate post -> verify -> full sha256 read-back -> VERIFY_OK.
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
-# Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6/work/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
+# Usage: fnirs_deposit.sh <ID> <snapdir>   Status: <ROOT>/<PATH_TO_DATA>/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
 ROOT=./cd $ROOT
 R6=./data
-ID=$1; SNAP=$2; WID=../../fnirs-bids-20261104/work/$ID; W=$R6/work/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
-# fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches /work/mk_vb_<n> collided -> readfail)
-export MK_WORK=/work/mkw_$ID; mkdir -p $MK_WORK
-[ "$(readlink -f $ROOT/work/$WID)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
+ID=$1; SNAP=$2; WID=../../fnirs-bids/<PATH_TO_DATA>/$ID; W=<ROOT>/<PATH_TO_DATA>/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
+# fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches /<WORK_DIR>/mk_vb_<n> collided -> readfail)
+export MK_WORK=/<WORK_DIR>/mkw_$ID; mkdir -p $MK_WORK
+[ "$(readlink -f $ROOT/<WORK_DIR>/$WID)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
 PY=$ROOT/env/bin/python; H=$ROOT/harness
 SHORT=fnirs-$ID
-mapfile -t PL < <($PY - "$R6/plan/plan.tsv" "$ID" <<'PYP'
+mapfile -t PL < <($PY - "<ROOT>/plan/plan.tsv" "$ID" <<'PYP'
 import csv,sys,re
 for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
     if r['id']==sys.argv[2]:
@@ -36,7 +36,7 @@ PYP
 )
 UP=${PL[0]:-}; TERMS=("${PL[1]:-}" "${PL[2]:-}" "${PL[3]:-}")
 [ -n "$UP" ] && [ -n "${TERMS[0]}" ] || { echo "plan row not found for $ID"; exit 2; }
-LOCKD=$ROOT/work/_deposit1022_gates; mkdir -p $LOCKD
+LOCKD=$ROOT/<WORK_DIR>/_deposit1022_gates; mkdir -p $LOCKD
 say(){ echo "$(date -u +%FT%TZ) ${JOB_NAME:-?} $*" | tee -a $ST; }
 hold(){ say "DEP_HOLD $*"; exit 4; }
 lock(){ # take one of max 4 shared live-gate slots
@@ -53,11 +53,11 @@ lock(){ # take one of max 4 shared live-gate slots
 unlock(){ [ -n "${LOCKME:-}" ] && mv $LOCKME $LOCKME.released 2>/dev/null; LOCKME=""; }
 trap unlock EXIT
 say "START $ID (fnirs_deposit) up=$UP"
-# dep1024d(from c): every git started by this Job (nemar-cli, git-annex, mku) runs with auto gc/maintenance off, also before .git exists
+# every git started by this Job (nemar-cli, git-annex, mku) runs with auto gc/maintenance off, also before .git exists
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONFIG_KEY_1=maintenance.auto GIT_CONFIG_VALUE_1=false
 # ---- markers / existing id
 [ -e $ROOT/PUBLICATION_HOLD ] || hold "PUBLICATION_HOLD missing"
-[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (Bruno 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
+[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
 [ -e $W/PUBLISH_DISABLED ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED
@@ -71,8 +71,8 @@ source $H/laneM_env.sh >/dev/null 2>&1
 laneM_setup_home
 export PATH="./data"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
-# the pod mounts only .../sdp190/bpinto: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); bpinto rbytes = group rbytes
-quota_free(){ $PY -c "import os;g='./data';b=g+'/bpinto'
+# the pod mounts only .../<GROUP_DIR>: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); <USER_DIR> rbytes = group rbytes
+quota_free(){ $PY -c "import os;g='./data';b=g+'/<USER_DIR>'
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
 print(q-u)"; }
@@ -100,16 +100,16 @@ elif [ $RESUME = 0 ]; then
   PF=$(grep -o "PRIVACY_FINDINGS [0-9]*" $RG/privacy.log | awk '{print $2}')
   $PY $H/ebrconv_privacy_bin.py $T $RG > $RG/privacy_bin.log 2>&1
   PB=$(grep -o "PRIVACY_BIN_FINDINGS [0-9]*" $RG/privacy_bin.log | awk '{print $2}')
-  # dep1023e/dep1024b: strings inside MAT files (v5 + HDF5) are not read by the two privacy scanners (hoy cfg paths held recording dates)
-  # dep1027herff: MAT strings over the WHOLE tree (no MAT expected in these drafts; the count of .mat files is logged)
+  # /strings inside MAT files (v5 + HDF5) are not read by the two privacy scanners (hoy cfg paths held recording dates)
+  # MAT strings over the WHOLE tree (no MAT expected in these drafts; the count of .mat files is logged)
   NMAT=$(find $T -path $T/.git -prune -o -iname '*.mat' -print | wc -l)
-  $PY $H/dep1023e_matstrscan.py $T > $RG/matstr.log 2>&1
+  $PY $H/pipeline_tool_matstrscan.py $T > $RG/matstr.log 2>&1
   MS=$(grep -o "DISTINCT [0-9]*" $RG/matstr.log 2>/dev/null | awk '{print $2}'); MS=${MS:-x}; say "matstr: mat_files=$NMAT $(tail -1 $RG/matstr.log | cut -c1-200)"
   RT=$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['rt_all'])" 2>/dev/null)
-  PSNAP=$R6/code/$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['converter_commit'])" 2>/dev/null); [ -d "$PSNAP/scripts" ] || PSNAP=$SNAP   # privacy rules of the converter that wrote the tree
+  PSNAP=<ROOT>/code/$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['converter_commit'])" 2>/dev/null); [ -d "$PSNAP/scripts" ] || PSNAP=$SNAP   # privacy rules of the converter that wrote the tree
   ( cd $PSNAP/scripts && $PY -m fnirs_bids.privacy $T $RG/fnirs_privacy.json --tokens $W/conv/forbidden_tokens.txt ) > $RG/fnirs_privacy.log 2>&1
   FP=$(grep -o "FNIRS_PRIVACY_FINDINGS [0-9]*" $RG/fnirs_privacy.log | awk '{print $2}'); say "fnirs privacy: $(tail -1 $RG/fnirs_privacy.log | cut -c1-200)"
-  $PY $R6/bin/fnirs_datescan.py $T > $RG/datescan.log 2>&1
+  $PY <ROOT>/bin/fnirs_datescan.py $T > $RG/datescan.log 2>&1
   DS=$(grep -o "DATESCAN hits=[0-9]*" $RG/datescan.log | cut -d= -f2); EB=$(grep -o "edf_bad=[0-9]*" $RG/datescan.log | cut -d= -f2)
   say "datescan: $(tail -1 $RG/datescan.log)"
   say "gate: deno_errors=$NERR codes=$(cut -c1-300 $RG/codes.txt) nemar_validate_rc=$NVRC privacy=${PF:-none} privacy_bin=${PB:-none} matstr=$MS readback=$RT"
@@ -122,7 +122,7 @@ say "tree files=$NF bytes=$SZ"
 # ---- duplicate check
 if [ $RESUME = 0 ]; then
 DUP=$D/dupcheck.txt; : > $DUP
-for f in $ROOT/work/*/NEMAR_ID $ROOT/work/*/*/NEMAR_ID $R6/work/*/NEMAR_ID; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
+for f in $ROOT/<WORK_DIR>/*/NEMAR_ID $ROOT/<WORK_DIR>/*/*/NEMAR_ID <ROOT>/<PATH_TO_DATA>/*/NEMAR_ID; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
   for s in "${TERMS[@]:0:3}"; do grep -qs -F "$s" $dd/bids/README $dd/bids/dataset_description.json && echo "WORKDIR_HIT $dd $(cat $f) term=$s" >> $DUP; done; done
 $PY - $D/nemar_api_datasets.json <<'PYX' || true
 import json,sys,time,urllib.request
@@ -158,15 +158,15 @@ FUZZ=$(grep -v -E "^(API_|===)" $DUP | grep -oE "nm0[0-9]{5}" | sort -u | tr '\n
 say "dupcheck fuzzy search ids (names do not contain the terms; not blocking): $FUZZ"
 say "dupcheck: $(grep -o 'API_LIST_N [0-9]*' $DUP) workdir_hits=$(grep -c WORKDIR_HIT $DUP) api='${HITS}' search='${SHITS}' reviewed='${REV}'"
 NLS=$(grep -o 'API_LIST_N [0-9]*' $DUP | awk '{print $2}'); [ "${NLS:-0}" -ge 300 ] || hold "NEMAR API listing failed or short (n=${NLS:-none})"
-# dep1024d(from c): cached PRIVATE inventory (work/dep1023e/privinv: private_inventory.json + dd/<nm>.{json,README}); no GitHub calls
-# dep1025a: + work/dep1025a/privinv_new = dataset_description/README of the 13 private repos created after that cache (nm000601-nm000614, fetched 25 Oct 03:4xZ)
-PIV=$ROOT/work/dep1023e/privinv
-for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/private_inventory.json $PIV/dd/* $ROOT/work/dep1025a/privinv_new/* $ROOT/work/dep1027lit/privinv_new/* $ROOT/work/dep1027herff/privinv_new/* 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
+# cached PRIVATE inventory (work//privinv: private_inventory.json + dd/<nm>.{json,README}); no GitHub calls
+# + work//privinv_new = dataset_description/README of the 13 private repos created after that cache (nm000601-nm000614, fetched 25 Oct 03:4xZ)
+PIV=$ROOT/<WORK_DIR>/pipeline_tool/privinv
+for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/private_inventory.json $PIV/dd/* $ROOT/<WORK_DIR>/pipeline_tool/privinv_new/* $ROOT/<WORK_DIR>/pipeline_tool/privinv_new/* $ROOT/<WORK_DIR>/pipeline_tool/privinv_new/* 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
 PIH=$(grep PRIVINV_HIT $DUP | grep -oE "nm0[0-9]{5}" | sort -u | grep -v -E "^(${REV}none)$" | tr '\n' ' ')
 say "dupcheck private inventory (cached, $(ls $PIV/dd 2>/dev/null | wc -l) files): hits='${PIH}' $(grep -c PRIVINV_HIT $DUP) lines"
 [ -z "$PIH" ] && ! grep PRIVINV_HIT $DUP | grep -q private_inventory.json || hold "private inventory mentions this dataset: $PIH (see $DUP)"
-# dep1027herff: lane_events markers (another lane already verified this source?) - names + content
-EV0=$ROOT/work/ieegorg_nemar/lane_events
+# lane_events markers (another lane already verified this source?) - names + content
+EV0=$ROOT/<WORK_DIR>/ieegorg_nemar/lane_events
 for s in "${TERMS[@]}" "$SHORT"; do grep -l -i -F "$s" $EV0/* 2>/dev/null | sed "s#^#LANE_EVENT_HIT term=$s file=#" >> $DUP; done
 ls $EV0 2>/dev/null | grep -i -F "$SHORT" | sed "s#^#LANE_EVENT_HIT name=#" >> $DUP
 say "dupcheck lane_events ($(ls $EV0 | wc -l) markers): $(grep -c LANE_EVENT_HIT $DUP) hits"
@@ -193,7 +193,7 @@ if [ ! -e $W/NEMAR_ID ]; then
   [ -s $W/NEMAR_ID ] || { say "DEP_FAIL create: no NEMAR_ID after the first nemar-cli upload (see $D/upload_create.log)"; exit 5; }
 fi
 NM=$(cat $W/NEMAR_ID)
-# dep1024d(from c): never let a detached git maintenance/gc/repack run in this repo (CephFS; Main lead 24 Oct)
+# never let a detached git maintenance/gc/repack run in this repo (CephFS; Main lead 24 Oct)
 say "git config: $("$WRAP" bash -c "export PATH=$TOOLS/gitshim:\$PATH; cd '$T' && git config gc.auto 0 && git config maintenance.auto false && echo gc.auto=\$(git config --get gc.auto) maintenance.auto=\$(git config --get maintenance.auto)" 2>&1 | tail -1)"
 # fb 05 Nov: the first nemar-cli upload can stop before the nemar-s3 special remote exists (e.g. 'Could not get upload
 # credentials: Internal Server Error'); mku1024 needs git-annex:remote.log, so resume nemar-cli once (same id) first
@@ -234,7 +234,7 @@ if [ "$HEAD" = "$RMAIN" ]; then MAINOK=1; else
 fi
 anx "git annex find --include='*' --format='\${key}\t\${bytesize}\t\${file}\n'" > $D/annexed.tsv
 NA=$(grep -c . $D/annexed.tsv)
-python3 $H/b3w8_pennepi_s3check.py $NM $D/s3_objects.tsv /work/s3env > $D/s3check.log 2>&1; rm -f /work/s3env
+python3 $H/b3w8_pennepi_s3check.py $NM $D/s3_objects.tsv /<WORK_DIR>/s3env > $D/s3check.log 2>&1; rm -f /<WORK_DIR>/s3env
 S3R=$(python3 - $D <<'PYX'
 import os,sys
 D=sys.argv[1]; s3={}
@@ -248,13 +248,13 @@ for l in open(f"{D}/annexed.tsv"):
 print(f"keys={n} exact={n-miss-wrong} missing={miss} wrong_size={wrong}")
 PYX
 )
-# dep1024d(from c): private / tags / releases / publish status from the live gate post that just passed (no extra gh calls)
+# private / tags / releases / publish status from the live gate post that just passed (no extra gh calls)
 LGP=$(grep LIVEGATE_OK $D/livegate_post.log | tail -1)
 PRIVG=$(echo "$LGP" | grep -o 'github_private=[a-z]*' | cut -d= -f2); TAGS=$(echo "$LGP" | grep -o 'tags=[0-9]*' | cut -d= -f2)
 RELS=$(echo "$LGP" | grep -o 'releases=[0-9]*' | cut -d= -f2); PS=$(echo "$LGP" | grep -o "publish='[^']*'" | sed "s/publish='//; s/'$//")
 say "verify nm=$NM head=$HEAD remote_main=$RMAIN main_ok=$MAINOK annexed=$NA s3: $S3R github_private=$PRIVG tags=$TAGS releases=$RELS publish='$PS' files=$NF bytes=$SZ"
 echo "$S3R" | grep -q "missing=0 wrong_size=0" && [ "$MAINOK" = 1 ] && [ "$PRIVG" = true ] && [ "$TAGS" = 0 ] && [ "$RELS" = 0 ] && [ "$PS" = "Status: none" ] || { say "DEP_FAIL verify"; exit 7; }
-# dep1024d: full S3 sha256 read-back of every annexed key + anonymous github.com page
+# full S3 sha256 read-back of every annexed key + anonymous github.com page
 bash $H/mku1024.sh $ID-rb $NM $T $W/mku1024rb --phases scan,upload,check --only-class OK,UP,REG --up-par 2 --ver-par 2 --conc 16 --part 64 --numworkers 32 > $D/mku_rb.log 2>&1; rbrc=$?
 RBV=$(cat $W/mku1024rb/verified*.tsv 2>/dev/null | grep -c 'sha256=match'); RBM=$(cat $W/mku1024rb/mismatch*.tsv 2>/dev/null | grep -c .)
 say "readback rc=$rbrc sha256_match_lines=$RBV mismatch=${RBM:-0} annexed=$NA :: $(tail -1 $W/mku1024rb/MK_OK 2>/dev/null || tail -1 $W/mku1024rb/MK_HOLD 2>/dev/null)"
@@ -264,13 +264,13 @@ say "anonymous github.com/nemarDatasets/$NM http=$GHA"
 [ "$GHA" = 404 ] || { say "DEP_FAIL anonymous github page http=$GHA"; exit 7; }
 echo "$(date -u +%FT%TZ) $NM head=$HEAD remote_main=$RMAIN annexed=$NA $S3R sha256_readback=$RBV/$NA private=true tags=0 releases=0 publish=none anon_github=404" > $W/VERIFY_OK
 say "DEP_DONE $NM $HEAD"
-EV=$R6/events; mkdir -p $EV
+EV=<ROOT>/events; mkdir -p $EV
 [ -e $EV/$SHORT.VERIFY_OK ] || { echo "$ID $NM $HEAD VERIFY_OK $(date -u +%FT%TZ)" > $EV/$SHORT.VERIFY_OK.tmp && mv $EV/$SHORT.VERIFY_OK.tmp $EV/$SHORT.VERIFY_OK; }
 
-# enrich lane (Bruno 5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
+# enrich lane (5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
 # code, review, gate), sourcedata/paper/ (OA PDF when the licence allows it) and code/qc/ (unit + channel checks) as version
 # 1.0.1, with all enrich gates (post_deposit_enrich.sh -> qc, paper, enrich_one.sh). NO_ENRICH=1 skips it.
-if [ "${NO_ENRICH:-0}" != 1 ] && [ -s $R6/enrich/CURRENT_SNAP ]; then
-  PE=$(cat $R6/enrich/CURRENT_SNAP)/scripts/fnirs_enrich_bin/post_deposit_enrich.sh
+if [ "${NO_ENRICH:-0}" != 1 ] && [ -s <ROOT>/enrich/CURRENT_SNAP ]; then
+  PE=$(cat <ROOT>/enrich/CURRENT_SNAP)/scripts/fnirs_enrich_bin/post_deposit_enrich.sh
   if [ -e "$PE" ]; then bash "$PE" $ID > $D/post_enrich.log 2>&1; say "post-deposit enrich: $(tail -1 $D/post_enrich.log | cut -c1-240)"; fi
 fi

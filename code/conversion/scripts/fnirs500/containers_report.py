@@ -1,6 +1,6 @@
 """Containers lane report: decisions, class changes vs a baseline classification, download totals, top new datasets.
 
-    python3 containers_report.py R5 BASELINE_TAG NEW_TAG > R5/containers/REPORT.md
+    python3 containers_report.py R5 BASELINE_TAG NEW_TAG > <ROOT>/containers/REPORT.md
 """
 import collections
 import csv
@@ -62,7 +62,7 @@ for (a, b), n in tr.most_common():
     P(f'| {a} | {b} | {n} |')
 P('')
 if dec:
-    P('## Container decisions (R5/containers/decisions.tsv)\n')
+    P('## Container decisions (<ROOT>/containers/decisions.tsv)\n')
     dc = collections.Counter(r['decision'] for r in dec.values())
     P(', '.join(f'{k} {v}' for k, v in dc.most_common()) + '\n')
     byc = collections.defaultdict(collections.Counter)

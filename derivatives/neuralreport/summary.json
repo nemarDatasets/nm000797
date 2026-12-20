@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-16T03:21:54+00:00",
   "dataset_id": "nm000797",
-  "dataset_title": "Public Speaking Anxiety: VR public-speaking fNIRS recordings",
+  "dataset_title": "Public Speaking Anxiety (fNIRS)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

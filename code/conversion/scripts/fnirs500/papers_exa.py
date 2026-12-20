@@ -1,6 +1,6 @@
 """Route 4 (gateway, small CLI calls): Exa semantic search for datasets still without a confirmed/probable link.
 
-    python3 papers_exa.py [--max-calls 280]   -> R5/papers/r4_exa.jsonl  (appends; one Exa call per dataset, cached by cid)
+    python3 papers_exa.py [--max-calls 280]   -> <ROOT>/papers/r4_exa.jsonl  (appends; one Exa call per dataset, cached by cid)
 
 Uses the literature-search-exa skill CLI (uv run scripts/exa_cli.py search ...); the key is read by the CLI, never here.
 Query: dataset title + 'fNIRS' + first paradigm word; results are reduced to DOIs / PMCIDs / arXiv ids found in the

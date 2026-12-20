@@ -1,4 +1,4 @@
-"""Compose R5/REPORT-tables.md from verified.tsv, summary.json, gold_recall.tsv, manifest and download ledger (offline).
+"""Compose <ROOT>/REPORT-tables.md from verified.tsv, summary.json, gold_recall.tsv, manifest and download ledger (offline).
 
     python3 report.py R5
 """

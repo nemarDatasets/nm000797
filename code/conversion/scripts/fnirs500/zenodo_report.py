@@ -1,6 +1,6 @@
 """Zenodo harvest -> 'what found what' table for ZENODO-API.md (offline).
 
-    python3 zenodo_report.py R5 > R5/zenodo/harvest/report.md
+    python3 zenodo_report.py R5 > <ROOT>/zenodo/harvest/report.md
 Per query family: hits, records read, records passing the fNIRS profile, gold records (by record or concept id),
 records not known to the 1103 lane (gold/REJECTED/extra rows), and records that ended VERIFIED_TS.
 """

@@ -1,6 +1,6 @@
 """Prioritised figshare detail calls (description, licence, files) for harvest hits whose title or query is fNIRS-specific.
 
-    python3 figshare_details.py R5/harvest      -> R5/harvest/figshare_details.records.jsonl
+    python3 figshare_details.py <ROOT>/harvest      -> <ROOT>/harvest/figshare_details.records.jsonl
 The full harvest Job (f500-h-figshare-*) details all 17k hits in arrival order (~7 h); this Job does the ~3.6k
 relevant ones first. Non-dataset item types (figure, journal contribution, media, preprint, thesis, poster) are skipped.
 """

@@ -1,4 +1,4 @@
-"""Merge the OpenAlex/Exa/OSF-related lane outputs (R5/extra, subagent b098fd36) into R5/verify (idempotent).
+"""Merge the OpenAlex/Exa/OSF-related lane outputs (<ROOT>/extra, helper run b098fd36) into <ROOT>/verify (idempotent).
 
     python3 merge_extra.py R5
 

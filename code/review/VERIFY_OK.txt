@@ -1,1 +1,1 @@
-2026-11-05T09:35:47Z nm000797 head=b792996135da7b6e2164c7ee6ab3786f2712c09e remote_main=b792996135da7b6e2164c7ee6ab3786f2712c09e annexed=48 keys=48 exact=48 missing=0 wrong_size=0 sha256_readback=48/48 private=true tags=0 releases=0 publish=none anon_github=404
+2026-11-05T09:35:47Z head=b792996135da7b6e2164c7ee6ab3786f2712c09e remote_main=b792996135da7b6e2164c7ee6ab3786f2712c09e annexed=48 keys=48 exact=48 missing=0 wrong_size=0 sha256_readback=48/48

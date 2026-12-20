@@ -1394,7 +1394,7 @@ def cmd_measure(argv):
 
 def _http_json(url, timeout=30):
     import urllib.request
-    req = urllib.request.Request(url, headers={'User-Agent': 'fnirs-census/1.0 (mailto:bruno.aristimunha@gmail.com)'})
+    req = urllib.request.Request(url, headers={'User-Agent': 'fnirs-census/1.0 (mailto:<CONTACT_EMAIL>)'})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode('utf-8'))
 

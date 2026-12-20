@@ -1,4 +1,4 @@
-"""Open-access paper PDF for a dataset deposit (enrich lane, Bruno 5 Nov 2026 10:52 UTC).
+"""Open-access paper PDF for a dataset deposit (enrich lane, 5 Nov 2026 10:52 UTC).
 
 For each dataset id: the top paper link of census/paper_links.csv with confidence confirmed or probable. Its OA locations
 are read from Europe PMC (REST core: license, PMCID) and OpenAlex (oa_locations: license, version, pdf_url). A PDF is
@@ -21,7 +21,7 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = 'fnirs-enrich/1.0 (mailto:bruno.aristimunha@gmail.com)'
+UA = 'fnirs-enrich/1.0 (mailto:<CONTACT_EMAIL>)'
 ALLOWED = {'cc-by': ('CC-BY', 'https://creativecommons.org/licenses/by/4.0/', 'redistribution allowed'),
            'cc-by-sa': ('CC-BY-SA', 'https://creativecommons.org/licenses/by-sa/4.0/', 'redistribution allowed'),
            'cc0': ('CC0', 'https://creativecommons.org/publicdomain/zero/1.0/', 'redistribution allowed'),
@@ -97,7 +97,7 @@ def pmc_aws(pmcid):
 
 
 def openalex(doi):
-    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=bruno.aristimunha@gmail.com')
+    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=<CONTACT_EMAIL>')
     return json.loads(txt)
 
 

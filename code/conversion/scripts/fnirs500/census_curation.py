@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """fNIRS census curation audit: position class + per-row curation gaps, score and fix list.
 
-Inputs (all under R5/census, read-only): fnirs_datasets.csv (334 x 99), positions/rec/*.json (census_positions.py),
+Inputs (all under <ROOT>/census, read-only): fnirs_datasets.csv (334 x 99), positions/rec/*.json (census_positions.py),
 measure3/rec/*.json (census.py measure, for units), qc_gold.tsv / gold.tsv (gold QC).
 Outputs: curation_gaps.csv (cid + curation columns), fnirs_datasets_curated.csv (joined copy), CURATION.md and
 dashboard_data.json (public-safe: no local paths) for docs/fnirs-census/dashboard.

@@ -2,7 +2,7 @@
 
 - conversion/scripts/: the fnirs_bids converter exactly as it was at commit ca02b73ce3 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/mendeley_j7cncgsvr5.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion once the upstream Mendeley Data v3 CSV files (https://data.mendeley.com/datasets/j7cncgsvr5/3, doi:10.17632/j7cncgsvr5.3; omitted from this BIDS tree) are placed under sourcedata/mendeley_j7cncgsvr5/.
+- conversion/run.sh: re-runs the conversion once the upstream Mendeley Data v3 CSV files (https://data.mendeley.com/datasets/j7cncgsvr5/3, doi:10.17632/j7cncgsvr5.3). The original files are not part of this BIDS tree and must be obtained from the source repository first.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README. The PNG plots are not included; they can be regenerated with the conversion code.
