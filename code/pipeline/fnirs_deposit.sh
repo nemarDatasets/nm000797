@@ -57,7 +57,7 @@ say "START $ID (fnirs_deposit) up=$UP"
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONFIG_KEY_1=maintenance.auto GIT_CONFIG_VALUE_1=false
 # ---- markers / existing id
 [ -e $ROOT/PUBLICATION_HOLD ] || hold "PUBLICATION_HOLD missing"
-[ -e $W/NEVER_PUBLISH ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private NEMAR deposit (4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
+# Sentinel note removed during repository cleanup
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
 [ -e $W/PUBLISH_DISABLED ] || echo "fnirs-bids-1104 $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED

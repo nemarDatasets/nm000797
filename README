@@ -36,7 +36,7 @@ The dataset `Name` in `dataset_description.json` and the heading of this README 
 
 ## Directory layout
 
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-publicspeaking_events.json`, `README`, `CHANGES`: BIDS metadata.
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-publicspeaking_events.json`, `README`, `CHANGES`, `LICENSE`: BIDS metadata and CC-BY-4.0 license.
 - `sub-01` ... `sub-24/nirs/`: per subject, `_coordsystem.json`, `_optodes.tsv`, and for each of the two probes (`acq-Probe1`, `acq-Probe2`) `_channels.tsv`, `_events.tsv`, `_nirs.json` and `_nirs.snirf`.
 - `sourcedata/`: `README` (provenance and the list of excluded source files) and `LICENCE-source.txt` (licence of the original release). No original data files are included.
 - `derivatives/neuralreport/`: `README.md`, `dataset_description.json`, `summary.json`, `report.html` (automated signal quality control).

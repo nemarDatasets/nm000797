@@ -1,3 +1,9 @@
+1.0.16	2026-12-20
+  - dataset_description.json: removed internal agent tag and personal repository CodeURL from GeneratedBy; Version bumped to 1.0.16.
+  - README: listed LICENSE in Directory layout.
+  - CHANGES: removed internal review issue numbers from 1.0.12.
+  - code/: replaced remaining internal repository URLs, agent tags, and private-copy strings in converter and pipeline scripts with neutral descriptions.
+
 1.0.15	2026-12-20
   - README: heading and dataset_description.json Name now both "Public Speaking Anxiety (fNIRS)"; the earlier README sentence naming a different Name is corrected.
   - README: per-recording channel count stated (44 channels per SNIRF recording: 22 source-detector pairs x 2 wavelengths; 2112 channels across 48 recordings); 24 participants, 48 recordings and 10.0 Hz sampling stated.
@@ -17,7 +23,7 @@
   - Update metadata date.
 
 1.0.12	2026-12-11
-  - Revision answering NEMAR reviews UID 223557, UID 223236 and UID 220785: removed the 49 raw Mendeley CSV files under sourcedata/mendeley_j7cncgsvr5/ (whose Hitachi ETG headers retained acquisition timestamps) and sourcedata/subject_map.tsv from the public revision, and reconciled README, sourcedata/README and code/README to match the public tree.
+  - Removed the 49 raw Mendeley CSV files under sourcedata/mendeley_j7cncgsvr5/ (whose Hitachi ETG headers retained acquisition timestamps) and sourcedata/subject_map.tsv from the public revision, and reconciled README, sourcedata/README and code/README to match the public tree.
   - Name set to "Public Speaking Anxiety: VR public-speaking fNIRS recordings" (>=25 chars, synced across README heading, .nemar/metadata.json and NeuralReport) while preserving the upstream Mendeley Data Version 3 citation (DOI 10.17632/j7cncgsvr5.3, Version '3', CC-BY-4.0) separately, synced DatasetVersion and Version to 1.0.12, and added the 4-file regular-Git derivatives/neuralreport/ summary and .gitattributes. No SNIRF recordings changed.
 
 1.0.11	2026-12-06

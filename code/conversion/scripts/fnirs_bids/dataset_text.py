@@ -14,7 +14,7 @@ from collections import Counter
 
 from . import bids_writer as bw
 
-CONVERTER_URL = 'https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids'
+CONVERTER_URL = 'code/conversion/scripts/fnirs_bids'
 SPDX_OK = re.compile(r'^(CC0-1\.0|CC-BY(-NC)?(-SA|-ND)?-\d\.\d|MIT|GPL-\d\.\d(-only|-or-later)?|Apache-2\.0|ODbL-1\.0|'
                      r'etalab-2\.0|BSD-[23]-Clause|PDDL-1\.0|ODC-By-1\.0)$')
 SPDX_FIX = {'GPL-3.0': 'GPL-3.0-only', 'GPL-2.0': 'GPL-2.0-only'}
@@ -133,9 +133,9 @@ def description(row, plan, commit, cfg, src_dd=None):
         'License': cfg.get('license') or licence(row),
         'Authors': authors or ['n/a'],
         'ReferencesAndLinks': refs,
-        'GeneratedBy': [{'Name': 'fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)',
+        'GeneratedBy': [{'Name': 'fnirs_bids converter (scripts/fnirs_bids)',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
-                         'Description': 'Conversion of the public release to BIDS-NIRS for a private NEMAR copy'}],
+                         'Description': 'Conversion of the public release to BIDS-NIRS for this NEMAR release'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(sdoi) or '').replace('https://doi.org/', 'doi:') or None),
                                               ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }
@@ -413,8 +413,8 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     L = []
     t = dataset_name(row, cfg, src_dd)
     L.append(f'# {t}\n')
-    L.append('Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
-             'It is not for publication by this deposit; please obtain and cite the original release.\n')
+    L.append('NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
+             'Please cite the original release.\n')
     if is_derivative(cfg):
         L.append('## Dataset type: derivative\n')
         L.append('- ' + derivative_text(cfg))

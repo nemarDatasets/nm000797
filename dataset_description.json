@@ -13,9 +13,8 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (code/conversion/scripts/fnirs_bids)",
       "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset. A copy of the converter and its pipeline scripts is in code/ of this repository."
     }
   ],
@@ -30,5 +29,5 @@
   "EthicsApprovals": [
     "ethics committee of East China Normal University"
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }
