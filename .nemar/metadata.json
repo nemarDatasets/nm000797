@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Public Speaking Anxiety (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants performing a virtual-reality public speaking task, collected to study public speaking anxiety. The data comprise 48 Hitachi ETG recordings (two probes per subject, 22 channels each, 10 Hz) converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release. Participant-level anxiety and speech performance ratings are included in participants.tsv.",
-  "methods_description": "Hitachi ETG continuous-wave fNIRS was recorded with two 3x5 probes per subject (22 channels each, two wavelengths, 10 Hz sampling) during a VR public speaking task. Event markers (codes 1-5) were taken from the Mark column. Raw light intensities were converted unchanged to SNIRF 1.1 CW amplitude channels.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants acquired in a virtual-reality public speaking anxiety paradigm. Data were collected with a Hitachi ETG system using two 3x5 probes per participant (22 channels each, 10 Hz sampling) and are converted to BIDS-NIRS (SNIRF). The dataset includes per-subject anxiety and performance ratings and event markers for the task.",
+  "methods_description": "Hitachi ETG continuous-wave fNIRS recorded with two 3x5 probes per subject (22 channels each, wavelengths 702 and 828 nm, 10 Hz sampling) during a VR public speaking task. Raw light-intensity tables were converted to SNIRF 1.1 as CW amplitude channels without filtering or resampling; events were derived from the Mark column.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,9 +20,6 @@
       "term": "virtual reality"
     },
     {
-      "term": "SNIRF"
-    },
-    {
       "term": "Anxiety",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
@@ -30,8 +27,10 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -75,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4c892fe3f72770c6054865219aa1fdd6dc6bf487ae1d6542ae2467472acddd1f"
+  "source_hash": "3643098fbbe1c539cfb2682a7758fef68d9fe5b0b29b1f959ff1b8cc9528bbbe"
 }
