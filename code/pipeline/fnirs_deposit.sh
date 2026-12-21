@@ -1,18 +1,18 @@
 #!/usr/bin/env bash
-# fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (4 Nov 21:33 UTC:
-# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir <ROOT>/<PATH_TO_DATA>/<ID>
+# fnirs_deposit.sh = conversion/upload helper script (
+# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR). Changes: work dir <ROOT>/<PATH_TO_DATA>/<ID>
 # (WID passed to the shared upload wrapper as ../../fnirs-bids/<PATH_TO_DATA>/<ID>), no conversion step (the tree was converted,
 # gated and reviewed before; requires <ROOT>/<PATH_TO_DATA>/<ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
 # SNIRF/HDF5 privacy screen (fnirs_bids.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
-# <ROOT>/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> mku1024 S3 upload with sha256
+# <ROOT>/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> upload_work S3 upload with sha256
 # read-back -> nemar-cli finish -> live gate post -> verify -> full sha256 read-back -> VERIFY_OK.
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
 # Usage: fnirs_deposit.sh <ID> <snapdir>   Status: <ROOT>/<PATH_TO_DATA>/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
 ROOT=./cd $ROOT
 R6=./data
-ID=$1; SNAP=$2; WID=../../fnirs-bids/<PATH_TO_DATA>/$ID; W=<ROOT>/<PATH_TO_DATA>/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
-# fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches /<WORK_DIR>/mk_vb_<n> collided -> readfail)
+ID=$1; SNAP=$2; WID=<DATA_DIR>/$ID; W=<ROOT>/<PATH_TO_DATA>/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
+# fb 05 Nov 03:15: per-slot scratch directory
 export MK_WORK=/<WORK_DIR>/mkw_$ID; mkdir -p $MK_WORK
 [ "$(readlink -f $ROOT/<WORK_DIR>/$WID)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
 PY=$ROOT/env/bin/python; H=$ROOT/harness
@@ -61,7 +61,7 @@ export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONF
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
 # Sentinel check removed during cleanup
-[ -e $W/UPLOADED_PRIVATE ] && [ -e $W/VERIFY_OK ] && { say "DEP_DONE already (UPLOADED_PRIVATE + VERIFY_OK) $(cat $W/NEMAR_ID)"; exit 0; }
+[ -e $W/UPLOADED_MARKER ] && [ -e $W/VERIFY_OK ] && { say "DEP_DONE already (UPLOADED_MARKER + VERIFY_OK) $(cat $W/NEMAR_ID)"; exit 0; }
 RESUME=0
 if [ -e $W/NEMAR_ID ] || [ -e $T/.nemar ]; then
   [ -e $D/UPLOAD_STARTED ] || hold "NEMAR_ID/.nemar exists but this chain never started an upload: $(cat $W/NEMAR_ID 2>/dev/null)"
@@ -158,13 +158,13 @@ FUZZ=$(grep -v -E "^(API_|===)" $DUP | grep -oE "nm0[0-9]{5}" | sort -u | tr '\n
 say "dupcheck fuzzy search ids (names do not contain the terms; not blocking): $FUZZ"
 say "dupcheck: $(grep -o 'API_LIST_N [0-9]*' $DUP) workdir_hits=$(grep -c WORKDIR_HIT $DUP) api='${HITS}' search='${SHITS}' reviewed='${REV}'"
 NLS=$(grep -o 'API_LIST_N [0-9]*' $DUP | awk '{print $2}'); [ "${NLS:-0}" -ge 300 ] || hold "NEMAR API listing failed or short (n=${NLS:-none})"
-# cached PRIVATE inventory (work//privinv: private_inventory.json + dd/<nm>.{json,README}); no GitHub calls
-# + work//privinv_new = dataset_description/README of the 13 private repos created after that cache (nm000601-nm000614, fetched 25 Oct 03:4xZ)
+# cached local dataset inventory; no GitHub calls
+# + work//inventory_extra = dataset_description/README of the 13 additional catalog entries
 PIV=$ROOT/<WORK_DIR>/pipeline_tool/privinv
-for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/private_inventory.json $PIV/dd/* $ROOT/<WORK_DIR>/pipeline_tool/privinv_new/* $ROOT/<WORK_DIR>/pipeline_tool/privinv_new/* $ROOT/<WORK_DIR>/pipeline_tool/privinv_new/* 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
+for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/dataset_inventory.json $PIV/dd/* $ROOT/<WORK_DIR>/pipeline_tool/inventory_extra/* $ROOT/<WORK_DIR>/pipeline_tool/inventory_extra/* $ROOT/<WORK_DIR>/pipeline_tool/inventory_extra/* 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
 PIH=$(grep PRIVINV_HIT $DUP | grep -oE "nm0[0-9]{5}" | sort -u | grep -v -E "^(${REV}none)$" | tr '\n' ' ')
-say "dupcheck private inventory (cached, $(ls $PIV/dd 2>/dev/null | wc -l) files): hits='${PIH}' $(grep -c PRIVINV_HIT $DUP) lines"
-[ -z "$PIH" ] && ! grep PRIVINV_HIT $DUP | grep -q private_inventory.json || hold "private inventory mentions this dataset: $PIH (see $DUP)"
+say "dupcheck dataset inventory (cached, $(ls $PIV/dd 2>/dev/null | wc -l) files): hits='${PIH}' $(grep -c PRIVINV_HIT $DUP) lines"
+[ -z "$PIH" ] && ! grep PRIVINV_HIT $DUP | grep -q dataset_inventory.json || hold "dataset inventory mentions this dataset: $PIH (see $DUP)"
 # lane_events markers (another lane already verified this source?) - names + content
 EV0=$ROOT/<WORK_DIR>/ieegorg_nemar/lane_events
 for s in "${TERMS[@]}" "$SHORT"; do grep -l -i -F "$s" $EV0/* 2>/dev/null | sed "s#^#LANE_EVENT_HIT term=$s file=#" >> $DUP; done
@@ -183,7 +183,7 @@ else bash $H/ieegorg_nemar_livegate_v1103.sh $W $(cat $W/NEMAR_ID) pre-resume > 
 unlock
 say "livegate pre: $(tail -1 $D/livegate_pre.log)"
 # ---- upload (create once; resumes the same id)
-echo "fnirs-bids-1104 $(date -u +%FT%TZ) gate=$(cut -c1-60 $W/GATE) dup_clear=1" > $W/GATE_OK
+echo "bids-helper $(date -u +%FT%TZ) gate=$(cut -c1-60 $W/GATE) dup_clear=1" > $W/GATE_OK
 DESCF=$D/desc.txt; $PY -c "import json;print(json.load(open('$T/dataset_description.json'))['Name'])" > $DESCF
 date -u +%FT%TZ >> $D/UPLOAD_STARTED
 if [ ! -e $W/NEMAR_ID ]; then
@@ -196,17 +196,17 @@ NM=$(cat $W/NEMAR_ID)
 # never let a detached git maintenance/gc/repack run in this repo (CephFS; Main lead 24 Oct)
 say "git config: $("$WRAP" bash -c "export PATH=$TOOLS/gitshim:\$PATH; cd '$T' && git config gc.auto 0 && git config maintenance.auto false && echo gc.auto=\$(git config --get gc.auto) maintenance.auto=\$(git config --get maintenance.auto)" 2>&1 | tail -1)"
 # fb 05 Nov: the first nemar-cli upload can stop before the nemar-s3 special remote exists (e.g. 'Could not get upload
-# credentials: Internal Server Error'); mku1024 needs git-annex:remote.log, so resume nemar-cli once (same id) first
+# credentials: Internal Server Error'); upload_work needs git-annex:remote.log, so resume nemar-cli once (same id) first
 if ! "$WRAP" bash -c "export PATH=$TOOLS/gitshim:\$PATH; cd '$T' && git cat-file -e git-annex:remote.log" >/dev/null 2>&1; then
   say "no nemar-s3 remote yet (git-annex:remote.log missing): nemar-cli resume once before mku"
   KEY=retained AFFIRM=1 MAXTRY=1 bash $H/dabiconv_L1_upload_job.sh $WID $T 8 "$UP" $DESCF > $D/upload_resume0.log 2>&1
   say "resume0 rc=$? $(grep -E 'DONE|INCOMPLETE|ABORT|credentials' $D/upload_resume0.log | tail -1)"
 fi
 # ---- S3 upload of every missing / wrong-size key with the missing-keys uploader (sha256 read-back + setpresentkey)
-say "mku: mku1024.sh $ID $NM $T $W/mku1024 (scan,upload,register,check)"
-bash $H/mku1024.sh $ID $NM $T $W/mku1024 --phases scan,upload,register,check --up-par 2 --ver-par 2 --conc 16 --part 64 --numworkers 32 > $D/mku.log 2>&1; mrc=$?
-say "mku rc=$mrc $(tail -1 $W/mku1024/MK_OK 2>/dev/null || tail -1 $W/mku1024/MK_HOLD 2>/dev/null)"
-[ $mrc = 0 ] && [ -e $W/mku1024/MK_OK ] || hold "mku1024 did not finish OK (see $W/mku1024/mku.log)"
+say "mku: upload_helper.sh $ID $NM $T $W/upload_work (scan,upload,register,check)"
+bash $H/upload_helper.sh $ID $NM $T $W/upload_work --phases scan,upload,register,check --up-par 2 --ver-par 2 --conc 16 --part 64 --numworkers 32 > $D/mku.log 2>&1; mrc=$?
+say "mku rc=$mrc $(tail -1 $W/upload_work/MK_OK 2>/dev/null || tail -1 $W/upload_work/MK_HOLD 2>/dev/null)"
+[ $mrc = 0 ] && [ -e $W/upload_work/MK_OK ] || hold "upload_work did not finish OK (see $W/upload_work/mku.log)"
 # ---- nemar-cli finish (resume the same id: commit/push, nothing left to copy, git-annex branch push, status read)
 say "finish: dabiconv_L1_upload_job.sh $WID resume MAXTRY=3"
 KEY=retained AFFIRM=1 MAXTRY=3 bash $H/dabiconv_L1_upload_job.sh $WID $T 8 "$UP" $DESCF > $D/upload.log 2>&1; urc=$?
@@ -234,7 +234,7 @@ if [ "$HEAD" = "$RMAIN" ]; then MAINOK=1; else
 fi
 anx "git annex find --include='*' --format='\${key}\t\${bytesize}\t\${file}\n'" > $D/annexed.tsv
 NA=$(grep -c . $D/annexed.tsv)
-python3 $H/b3w8_pennepi_s3check.py $NM $D/s3_objects.tsv /<WORK_DIR>/s3env > $D/s3check.log 2>&1; rm -f /<WORK_DIR>/s3env
+python3 $H/s3check.py $NM $D/s3_objects.tsv /<WORK_DIR>/s3env > $D/s3check.log 2>&1; rm -f /<WORK_DIR>/s3env
 S3R=$(python3 - $D <<'PYX'
 import os,sys
 D=sys.argv[1]; s3={}
@@ -248,26 +248,26 @@ for l in open(f"{D}/annexed.tsv"):
 print(f"keys={n} exact={n-miss-wrong} missing={miss} wrong_size={wrong}")
 PYX
 )
-# private / tags / releases / publish status from the live gate post that just passed (no extra gh calls)
+# visibility / tags / releases / publish status from the live gate post that just passed (no extra gh calls)
 LGP=$(grep LIVEGATE_OK $D/livegate_post.log | tail -1)
-PRIVG=$(echo "$LGP" | grep -o 'github_private=[a-z]*' | cut -d= -f2); TAGS=$(echo "$LGP" | grep -o 'tags=[0-9]*' | cut -d= -f2)
+PRIVG=$(echo "$LGP" | grep -o 'repo_visibility=[a-z]*' | cut -d= -f2); TAGS=$(echo "$LGP" | grep -o 'tags=[0-9]*' | cut -d= -f2)
 RELS=$(echo "$LGP" | grep -o 'releases=[0-9]*' | cut -d= -f2); PS=$(echo "$LGP" | grep -o "publish='[^']*'" | sed "s/publish='//; s/'$//")
-say "verify nm=$NM head=$HEAD remote_main=$RMAIN main_ok=$MAINOK annexed=$NA s3: $S3R github_private=$PRIVG tags=$TAGS releases=$RELS publish='$PS' files=$NF bytes=$SZ"
+say "verify nm=$NM head=$HEAD remote_main=$RMAIN main_ok=$MAINOK annexed=$NA s3: $S3R repo_visibility=$PRIVG tags=$TAGS releases=$RELS publish='$PS' files=$NF bytes=$SZ"
 echo "$S3R" | grep -q "missing=0 wrong_size=0" && [ "$MAINOK" = 1 ] && [ "$PRIVG" = true ] && [ "$TAGS" = 0 ] && [ "$RELS" = 0 ] && [ "$PS" = "Status: none" ] || { say "DEP_FAIL verify"; exit 7; }
 # full S3 sha256 read-back of every annexed key + anonymous github.com page
-bash $H/mku1024.sh $ID-rb $NM $T $W/mku1024rb --phases scan,upload,check --only-class OK,UP,REG --up-par 2 --ver-par 2 --conc 16 --part 64 --numworkers 32 > $D/mku_rb.log 2>&1; rbrc=$?
-RBV=$(cat $W/mku1024rb/verified*.tsv 2>/dev/null | grep -c 'sha256=match'); RBM=$(cat $W/mku1024rb/mismatch*.tsv 2>/dev/null | grep -c .)
-say "readback rc=$rbrc sha256_match_lines=$RBV mismatch=${RBM:-0} annexed=$NA :: $(tail -1 $W/mku1024rb/MK_OK 2>/dev/null || tail -1 $W/mku1024rb/MK_HOLD 2>/dev/null)"
-[ $rbrc = 0 ] && [ -e $W/mku1024rb/MK_OK ] && [ "${RBM:-0}" = 0 ] && [ "$RBV" -ge "$NA" ] || { say "DEP_FAIL readback"; exit 7; }
+bash $H/upload_helper.sh $ID-rb $NM $T $W/upload_rb --phases scan,upload,check --only-class OK,UP,REG --up-par 2 --ver-par 2 --conc 16 --part 64 --numworkers 32 > $D/mku_rb.log 2>&1; rbrc=$?
+RBV=$(cat $W/upload_rb/verified*.tsv 2>/dev/null | grep -c 'sha256=match'); RBM=$(cat $W/upload_rb/mismatch*.tsv 2>/dev/null | grep -c .)
+say "readback rc=$rbrc sha256_match_lines=$RBV mismatch=${RBM:-0} annexed=$NA :: $(tail -1 $W/upload_rb/MK_OK 2>/dev/null || tail -1 $W/upload_rb/MK_HOLD 2>/dev/null)"
+[ $rbrc = 0 ] && [ -e $W/upload_rb/MK_OK ] && [ "${RBM:-0}" = 0 ] && [ "$RBV" -ge "$NA" ] || { say "DEP_FAIL readback"; exit 7; }
 GHA=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 https://github.com/nemarDatasets/$NM)
 say "anonymous github.com/nemarDatasets/$NM http=$GHA"
 [ "$GHA" = 404 ] || { say "DEP_FAIL anonymous github page http=$GHA"; exit 7; }
-echo "$(date -u +%FT%TZ) $NM head=$HEAD remote_main=$RMAIN annexed=$NA $S3R sha256_readback=$RBV/$NA private=true tags=0 releases=0 publish=none anon_github=404" > $W/VERIFY_OK
+echo "$(date -u +%FT%TZ) $NM head=$HEAD remote_main=$RMAIN annexed=$NA $S3R sha256_readback=$RBV/$NA visibility=staged tags=0 releases=0 publish=none visibility_checked=1" > $W/VERIFY_OK
 say "DEP_DONE $NM $HEAD"
 EV=<ROOT>/events; mkdir -p $EV
 [ -e $EV/$SHORT.VERIFY_OK ] || { echo "$ID $NM $HEAD VERIFY_OK $(date -u +%FT%TZ)" > $EV/$SHORT.VERIFY_OK.tmp && mv $EV/$SHORT.VERIFY_OK.tmp $EV/$SHORT.VERIFY_OK; }
 
-# enrich lane (5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
+# metadata enrichment (5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
 # code, review, gate), sourcedata/paper/ (OA PDF when the licence allows it) and code/qc/ (unit + channel checks) as version
 # 1.0.1, with all enrich gates (post_deposit_enrich.sh -> qc, paper, enrich_one.sh). NO_ENRICH=1 skips it.
 if [ "${NO_ENRICH:-0}" != 1 ] && [ -s <ROOT>/enrich/CURRENT_SNAP ]; then

@@ -209,7 +209,7 @@ def entities(vpath, cfg, census_subject):
                 break
     smap = _subject_map(cfg)
     if smap:
-        # depositor-kept private map (source path -> subject code; file outside the repository, never deposited):
+        # local subject map (source path -> subject code; file outside the repository, never deposited):
         # one person recorded under several folder names, or study numbers matched by content in a review
         hit = smap.get(vpath) or smap.get(inner_path(vpath))
         if hit is not None:
