@@ -1,3 +1,5 @@
+1.0.18	2026-12-21
+  - derivatives/neuralreport/ and code/: scrubbed remaining internal cluster, scheduler, and pipeline tokens in summary.json, report.html, fnirs_deposit.sh, common.py, and download.py; bumped Version to 1.0.18.
 1.0.17	2026-12-21
   - code/: scrubbed remaining internal pipeline labels and non-existent review verification path in code/review/REVIEW_PASS.txt; bumped Version to 1.0.17.
 1.0.16	2026-12-20

@@ -6,7 +6,7 @@ MANIFEST rows: {cid, source, target_dir, total_bytes, files: [{name, url, size, 
 `lane` == LANE, smallest datasets first (largest last). Per file: stream to <path>.part (Range-resume when the server
 supports it), hash while streaming (md5/sha256 from the repository; size-only when none is published), atomic rename on
 match, mismatch -> <path>.bad-<stamp> kept aside and the file retried once. Per dataset: receipt.json (+ DONE when every
-file verified). Global guards, checked before every dataset: free space on the group Ceph >= floor (default 20 TB,
+file verified). Global guards, checked before every dataset: free space on shared storage >= floor (default 20 TB,
 PAUSED_FLOOR_<lane> written) and, only when --cap-tb is given, bytes claimed by all lanes <= cap (PAUSED_CAP_<lane>).
 There is no default cap (the 2 TB default was lifted on 2026-11-03; it paused lanes on other lanes' claims).
 """
