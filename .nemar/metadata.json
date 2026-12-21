@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Public Speaking Anxiety (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants during a virtual reality public speaking anxiety task, collected by ECNU VRLab. Data were acquired with a Hitachi ETG system using two 3x5 probes per subject (22 channels each, 10 Hz) and converted to BIDS-NIRS (SNIRF). Participant-level anxiety and speech performance ratings are included in participants.tsv.",
-  "methods_description": "Hitachi ETG recordings (two 3x5 probes per subject, 22 channels each, 10 Hz sampling, two wavelengths of 702 and 828 nm) of raw light intensity during a VR public speaking task. Event markers were taken from the Mark column. Signals were converted to SNIRF 1.1 as CW amplitude data without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants collected in a virtual reality public speaking anxiety paradigm at East China Normal University. The dataset contains 48 Hitachi ETG recordings (two 3x5 probes per subject, 22 channels each, 10 Hz) totaling about 5.2 hours, converted to BIDS-NIRS (SNIRF). Participant-level ratings of anxiety and speech performance are provided in participants.tsv.",
+  "methods_description": "Hitachi ETG fNIRS recordings with two 3x5 probes per participant, sampled at 10 Hz, 22 channels per probe at 702 and 828 nm wavelengths, during a VR public speaking task. Raw light intensity tables were converted to SNIRF as CW amplitude channels without filtering or resampling; event markers were converted to stim groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,15 +20,18 @@
       "term": "virtual reality"
     },
     {
-      "term": "social anxiety"
-    },
-    {
-      "term": "SNIRF"
-    },
-    {
       "term": "Anxiety",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -72,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4d2444412195ac9fafe2cd698650436b159ee5c6aa354ce42d868b97b2a5588d"
+  "source_hash": "b53038359dfcee79c57ef1f387730ec3d6c3eb16eaa7a7f9e4699d3929032276"
 }
