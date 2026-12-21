@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Public Speaking Anxiety (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 participants collected in a virtual reality public speaking anxiety paradigm at East China Normal University. The dataset contains 48 Hitachi ETG recordings (two 3x5 probes per subject, 22 channels each, 10 Hz) totaling about 5.2 hours, converted to BIDS-NIRS (SNIRF). Participant-level ratings of anxiety and speech performance are provided in participants.tsv.",
-  "methods_description": "Hitachi ETG fNIRS recordings with two 3x5 probes per participant, sampled at 10 Hz, 22 channels per probe at 702 and 828 nm wavelengths, during a VR public speaking task. Raw light intensity tables were converted to SNIRF as CW amplitude channels without filtering or resampling; event markers were converted to stim groups.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 participants during a virtual-reality public speaking task designed to elicit public speaking anxiety. Continuous-wave data were collected at 10 Hz with two 3x5 probes per subject (22 channels each, two wavelengths) and converted to BIDS-NIRS (SNIRF) format. Participant-level anxiety and speech performance ratings are included.",
+  "methods_description": "Recordings were acquired with a Hitachi ETG system using two 3x5 probes per participant (22 channels each, wavelengths 702 and 828 nm, 10 Hz sampling) during a VR public speaking task. Raw light-intensity exports were converted unchanged to SNIRF 1.1 CW amplitude channels, with event markers converted to stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "SNIRF"
@@ -75,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b53038359dfcee79c57ef1f387730ec3d6c3eb16eaa7a7f9e4699d3929032276"
+  "source_hash": "6fcf66eebb866c57fd8378ca42afae4db957acaf19376e2589e34e3652bf342b"
 }
