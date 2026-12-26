@@ -38,7 +38,7 @@ The dataset `Name` in `dataset_description.json` and the heading of this README 
 
 ## Directory layout
 
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-publicspeaking_events.json`, `README`, `CHANGES`, `LICENSE`: BIDS metadata and CC-BY-4.0 license.
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-publicspeaking_events.json`, `README.md`, `CHANGES`, `LICENSE`: BIDS metadata and CC-BY-4.0 license.
 - `sub-01` ... `sub-24/nirs/`: per subject, `_coordsystem.json`, `_optodes.tsv`, and for each of the two probes (`acq-Probe1`, `acq-Probe2`) `_channels.tsv`, `_events.tsv`, `_nirs.json` and `_nirs.snirf`.
 - `sourcedata/`: `README` (provenance and the list of excluded source files) and `LICENCE-source.txt` (licence of the original release). No original data files are included.
 - `derivatives/neuralreport/`: `README.md`, `dataset_description.json`, `summary.json`, `report.html` (automated signal quality control).
@@ -48,8 +48,8 @@ The dataset `Name` in `dataset_description.json` and the heading of this README 
 ## Contents of this copy
 
 - Recordings converted: 48 of 48 selected (table files in the release); subjects: 24; total duration: 5.177 h.
-- fNIRS recording files found by the census, by format: {'table': 48}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 1}. They stay available from the source repository.
+- fNIRS recording files in the release: 48 CSV tables, all converted.
+- Other files in the release, not converted (one CSV file, ratings.csv). It stays available from the source repository.
 - ratings.csv (per-subject scores) is not copied as a file; its values are in participants.tsv. The 48 *_MES_Probe<k>.csv files are the converted recordings.
 - Tasks (BIDS task labels): publicspeaking.
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2112}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
@@ -58,7 +58,6 @@ The dataset `Name` in `dataset_description.json` and the heading of this README 
 
 - participants.tsv lists the 24 converted subjects. Columns PRCS, performance, performance_rater1, performance_rater2, performance_rater3, performance_rater4 come from the source participants.tsv or the recording file headers (24 subjects).
 - Columns PRCS, performance and performance_rater1-4 are copied unchanged from the release file ratings.csv (one row per subject, key 'sub' = source subject number). The release does not define the scales; the column names are as given in that file.
-- Census value, population: clinical: anxiety (source: metadata text).
 
 ## Conversion
 
@@ -76,11 +75,10 @@ The dataset `Name` in `dataset_description.json` and the heading of this README 
 ## Optode positions
 
 - The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
 
 ## Events
 
-- 240 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 240 events over all runs, one events.tsv per run with events; trial_type is the code from the source Mark column.
 - Events come from the Mark column (codes 1-5 in most files; files of sub21-sub24 carry only code 1, five to six times; sub3 lacks code 2, sub12/sub15 repeat codes). The meaning of the codes is not stated in the release; trial_type is the raw code and durations are unknown.
 
 ## Known gaps

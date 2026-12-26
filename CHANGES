@@ -1,3 +1,7 @@
+1.0.19	2026-12-26
+  - README: directory layout names README.md; internal inventory wording replaced by plain file counts; event trial_type description made consistent with the source Mark codes.
+  - derivatives/neuralreport/summary.json: removed two empty job-scheduler fields.
+
 1.0.18	2026-12-21
   - derivatives/neuralreport/ and code/: scrubbed remaining internal cluster, scheduler, and pipeline tokens in summary.json, report.html, fnirs_deposit.sh, common.py, and download.py; bumped Version to 1.0.18.
 1.0.17	2026-12-21
